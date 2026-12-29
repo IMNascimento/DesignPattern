@@ -9,3 +9,4 @@ Cada pasta traz o código de um artigo, em Python e TypeScript, com testes e, qu
 | [03-comportamento](03-comportamento) | Strategy, State, Template Method |
 | [04-interfaces](04-interfaces) | Adapter, Facade, Bridge |
 | [05-envolver](05-envolver) | Decorator, Proxy |
+| [06-pedidos](06-pedidos) | Chain of Responsibility, Command, Memento |
