@@ -1,0 +1,67 @@
+{
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "notify": {
+    "observadores": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "ingenuo_ns": [
+      84.54309499938972,
+      269.2011999897659,
+      2044.1150008991824,
+      19470.58000951074
+    ],
+    "copia_ns": [
+      131.81838497985154,
+      334.889350051526,
+      2213.1849982542917,
+      20623.35999653442
+    ],
+    "fraco_ns": [
+      343.691045018204,
+      2460.250449803425,
+      23327.14650037815,
+      236627.80000449857
+    ],
+    "ns_por_observador_ingenuo": 19.47058000951074,
+    "expoente_ingenuo": 0.9296509487275618,
+    "ns_por_observador_copia": 20.62335999653442,
+    "expoente_copia": 0.8947290430976452,
+    "ns_por_observador_fraco": 236.62780000449857,
+    "expoente_fraco": 0.9915432230530419
+  },
+  "esquecidos": {
+    "observadores": 20000,
+    "payload_bytes": 2000,
+    "forte_MB": 45.473328,
+    "fraco_MB": 11.693328,
+    "fraco_depois_de_notify_MB": 0.000473
+  },
+  "mediador": {
+    "participantes": [
+      5,
+      10,
+      50,
+      100
+    ],
+    "referencias_diretas": [
+      20,
+      90,
+      2450,
+      9900
+    ],
+    "referencias_mediador": [
+      5,
+      10,
+      50,
+      100
+    ],
+    "enviar_para_9_ns": {
+      "direto": 689.9220200284617,
+      "mediador": 1173.4499000158394
+    }
+  }
+}
