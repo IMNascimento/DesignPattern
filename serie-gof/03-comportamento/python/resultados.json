@@ -1,0 +1,33 @@
+{
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "strategy_ns": {
+    "funcao_direta": 72.70319199596997,
+    "objeto_estrategia": 95.74959799647331,
+    "dict_de_funcoes": 89.89043800102081,
+    "if_primeiro_ramo": 51.110902000800706,
+    "if_ultimo_ramo": 124.60775200452191
+  },
+  "state": {
+    "caminho_feliz_ns": {
+      "classes_state": 493.3077200257685,
+      "tabela": 453.3057400112739,
+      "if_elif": 259.5377499528695
+    },
+    "transicao_ilegal_ns": {
+      "classes_state": 637.6376999833155,
+      "tabela": 648.5176400019554,
+      "if_elif": 492.94170006760396
+    }
+  },
+  "template": {
+    "vazio_ns": {
+      "template_method": 3567.3696600133553,
+      "funcoes": 3670.3829999896698
+    },
+    "cem_linhas_us": {
+      "template_method": 104.1781425010413,
+      "funcoes": 104.38419400088605
+    }
+  }
+}
