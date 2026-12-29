@@ -1,0 +1,30 @@
+{
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "nos": 1113,
+  "texto_caracteres": 3209,
+  "avaliar_ns_por_no": {
+    "interpreter_metodo_eval": 46.4596765461512,
+    "visitor_accept": 64.72827192831323,
+    "singledispatch": 299.03882598886133,
+    "match": 563.749125498654,
+    "compilado_pelo_python": 6.299913147094543
+  },
+  "custos_unicos_us": {
+    "analisar_texto": 1197.3085667705163,
+    "gerar_e_compilar": 1471.3191999665771,
+    "simplificar": 507.26679997751495,
+    "imprimir": 142.7461699495325
+  },
+  "avaliar_us": {
+    "interpreter": 51.83967667107936,
+    "compilado": 6.937166666223978
+  },
+  "compilar_se_paga_depois_de": 32.766970038144436,
+  "reanalisar_a_cada_vez_us": 1249.1482434415957,
+  "analisar_uma_vez_us": 51.83967667107936,
+  "simplificacao": {
+    "antes": 1113,
+    "depois": 947
+  }
+}
