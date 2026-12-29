@@ -7,3 +7,4 @@ Cada pasta traz o código de um artigo, em Python e TypeScript, com testes e, qu
 | [01-criar-objetos](01-criar-objetos) | Factory Method, Abstract Factory, Builder |
 | [02-instancias](02-instancias) | Singleton, Prototype, Flyweight |
 | [03-comportamento](03-comportamento) | Strategy, State, Template Method |
+| [04-interfaces](04-interfaces) | Adapter, Facade, Bridge |

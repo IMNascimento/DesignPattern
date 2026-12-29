@@ -1,0 +1,52 @@
+{
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "adapter_ns": {
+    "legado_direto": 357.63389331502066,
+    "legado_adaptado": 798.1969233272442,
+    "moderno_direto": 373.3301566535374,
+    "moderno_adaptado": 771.5240933369689,
+    "so_criar_receipt": 330.98369667034905,
+    "moderno_dois_adaptadores": 802.3200633275943
+  },
+  "facade": {
+    "caminho_feliz_ns": {
+      "fachada": 1727.9428799520247,
+      "manual": 1724.4884799583815
+    },
+    "recusado_ns": {
+      "fachada": 1308.5316399519797,
+      "manual": 1365.6633099890314
+    },
+    "linhas_do_cliente": {
+      "com_fachada": 1,
+      "sem_fachada": 11
+    }
+  },
+  "bridge": {
+    "enviar_ns": {
+      "ponte": 131.33239399758168,
+      "classe_por_combinacao": 79.7565940010827
+    },
+    "classes": [
+      {
+        "abstracoes": 2,
+        "canais": 3,
+        "sem_ponte": 6,
+        "com_ponte": 5
+      },
+      {
+        "abstracoes": 5,
+        "canais": 5,
+        "sem_ponte": 25,
+        "com_ponte": 10
+      },
+      {
+        "abstracoes": 10,
+        "canais": 10,
+        "sem_ponte": 100,
+        "com_ponte": 20
+      }
+    ]
+  }
+}
