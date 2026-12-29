@@ -1,0 +1,7 @@
+# Série: os 23 padrões do GoF, por problema
+
+Cada pasta traz o código de um artigo, em Python e TypeScript, com testes e, quando o artigo mede custo, o script de medição.
+
+| Pasta | Padrões |
+|---|---|
+| [01-criar-objetos](01-criar-objetos) | Factory Method, Abstract Factory, Builder |
