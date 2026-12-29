@@ -5,3 +5,4 @@ Cada pasta traz o código de um artigo, em Python e TypeScript, com testes e, qu
 | Pasta | Padrões |
 |---|---|
 | [01-criar-objetos](01-criar-objetos) | Factory Method, Abstract Factory, Builder |
+| [02-instancias](02-instancias) | Singleton, Prototype, Flyweight |

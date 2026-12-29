@@ -1,0 +1,117 @@
+{
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "singleton_acesso_ns": {
+    "modulo_atributo": 22.920727991731837,
+    "functools_cache": 23.4652399958577,
+    "new_ingenuo": 110.86132501077373,
+    "new_com_trava": 78.51288999518147,
+    "criar_objeto_comum": 102.05660200153943
+  },
+  "singleton_corrida": {
+    "ingenuo": {
+      "inicializacoes_por_tentativa": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "media": 16.0,
+      "max": 16
+    },
+    "com_trava": {
+      "inicializacoes_por_tentativa": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "media": 1.0,
+      "max": 1
+    },
+    "threads": 16,
+    "tentativas": 20
+  },
+  "prototype": {
+    "tamanho_json_bytes": 105559,
+    "parse_json_us": 187.07662999077002,
+    "shallow_us": 1.1793890000262763,
+    "deepcopy_us": 907.8902200053562,
+    "clone_manual_us": 46.61158049930236
+  },
+  "flyweight": {
+    "escala": [
+      {
+        "n": 10000,
+        "ingenuo_MB": 1.365368,
+        "ingenuo_ms": 6.774244997359347,
+        "flyweight_MB": 0.727064,
+        "flyweight_ms": 3.1607719938619994
+      },
+      {
+        "n": 100000,
+        "ingenuo_MB": 16.143256,
+        "ingenuo_ms": 73.17681599670323,
+        "flyweight_MB": 9.744832,
+        "flyweight_ms": 34.49292799632531
+      },
+      {
+        "n": 400000,
+        "ingenuo_MB": 66.634936,
+        "ingenuo_ms": 303.8190540028154,
+        "flyweight_MB": 41.036512,
+        "flyweight_ms": 143.74664200295229
+      }
+    ],
+    "pesado": [
+      {
+        "n": 1000,
+        "ingenuo_MB": 4.25816,
+        "ingenuo_ms": 426.3265369954752,
+        "flyweight_MB": 0.090188,
+        "flyweight_ms": 1.8802380000124685
+      },
+      {
+        "n": 5000,
+        "ingenuo_MB": 21.287184,
+        "ingenuo_ms": 2140.2220750023844,
+        "flyweight_MB": 0.379212,
+        "flyweight_ms": 3.02884700067807
+      }
+    ],
+    "get_existente_ns": 129.81102199410088,
+    "criar_estilo_ns": 488.5246499907226
+  }
+}
