@@ -1,0 +1,60 @@
+{
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "balanceada": {
+    "n2047": {
+      "nos": 2047,
+      "tamanho_recursivo_ns_por_no": 134.62109497965653,
+      "tamanho_iterativo_ns_por_no": 127.16565856533192,
+      "gerador_recursivo_ns_por_no": 232.20696115359655,
+      "gerador_pilha_ns_por_no": 173.81815986321703,
+      "classe_iterador_ns_por_no": 207.0295529506382,
+      "largura_ns_por_no": 113.22965969542174
+    },
+    "n37449": {
+      "nos": 37449,
+      "tamanho_recursivo_ns_por_no": 63.35133651950687,
+      "tamanho_iterativo_ns_por_no": 177.66838633518032,
+      "gerador_recursivo_ns_por_no": 232.7035755405019,
+      "gerador_pilha_ns_por_no": 169.2207108693724,
+      "classe_iterador_ns_por_no": 195.95670379913543,
+      "largura_ns_por_no": 149.34447915973323
+    }
+  },
+  "cadeia_funda": {
+    "profundidade": [
+      100,
+      200,
+      400,
+      800
+    ],
+    "recursivo_ns_por_no": [
+      535.3667869719538,
+      897.7727687441586,
+      1795.0499270669254,
+      3837.0564919175304
+    ],
+    "pilha_ns_por_no": [
+      170.10981116212602,
+      169.97370270875834,
+      167.96113893193063,
+      165.73408225831167
+    ],
+    "expoente_recursivo_na_profundidade": 0.9523803110350184,
+    "expoente_pilha_na_profundidade": -0.012997219211420614
+  },
+  "cache": {
+    "nos": 37449,
+    "profundidade_da_folha": 5,
+    "sem_cache_us": 2400.537899666233,
+    "com_cache_acerto_ns": 28.484025024226867,
+    "edicao_mais_leitura_us": 3.3939599961740896
+  },
+  "busca": {
+    "nos": 37449,
+    "preguicoso_ns": 613.2548998721177,
+    "ansioso_us": 6722.978220059304,
+    "preguicoso_pico_KB": 0.864,
+    "ansioso_pico_KB": 312.648
+  }
+}

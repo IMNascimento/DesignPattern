@@ -11,3 +11,4 @@ Cada pasta traz o código de um artigo, em Python e TypeScript, com testes e, qu
 | [05-envolver](05-envolver) | Decorator, Proxy |
 | [06-pedidos](06-pedidos) | Chain of Responsibility, Command, Memento |
 | [07-eventos](07-eventos) | Observer, Mediator |
+| [08-arvores](08-arvores) | Composite, Iterator |
