@@ -1,0 +1,23 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "sitio_de_chamada_ns_por_chamada": {
+  "1": 22.543077147219037,
+  "2": 28.81897705009351,
+  "4": 31.467796386408512,
+  "8": 33.91686034959207,
+  "16": 34.424400393362475
+ },
+ "despacho_por_tipo_ns": {
+  "metodo_virtual_4_tipos": 29.950094237563007,
+  "isinstance_4_ramos": 76.8316235522093,
+  "singledispatch_4_tipos": 276.3332519606365
+ },
+ "contrato": {
+  "violacoes_StrictSms": 2,
+  "violacoes_SilentNotifier": 4,
+  "violacoes_Email": 0
+ }
+}

@@ -8,3 +8,4 @@ Sete artigos que antecedem a [série dos 23 padrões do GoF](../serie-gof). Cada
 | [02-abstracao-e-interface](02-abstracao-e-interface) | abstração e interface |
 | [03-associacao-agregacao-composicao](03-associacao-agregacao-composicao) | associação, agregação e composição |
 | [04-heranca-contra-composicao](04-heranca-contra-composicao) | herança contra composição |
+| [05-polimorfismo](05-polimorfismo) | polimorfismo |
