@@ -1,0 +1,7 @@
+# Série: orientação a objetos de verdade
+
+Sete artigos que antecedem a [série dos 23 padrões do GoF](../serie-gof). Cada pasta traz o código de um artigo, em Python e TypeScript, com testes e o script de medição.
+
+| Pasta | Tema |
+|---|---|
+| [01-objeto-estado-encapsulamento](01-objeto-estado-encapsulamento) | objeto, estado e encapsulamento |

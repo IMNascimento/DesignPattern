@@ -1,0 +1,45 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "memoria_bytes_por_objeto": {
+  "classe_com_dict": 136.09368,
+  "classe_com_slots": 104.07988,
+  "dataclass_slots": 104.07952,
+  "dataclass_frozen_slots": 104.08012,
+  "namedtuple": 120.0804,
+  "tupla": 112.07944,
+  "dict": 224.07944
+ },
+ "tamanho_getsizeof": {
+  "dict_objeto_mais_dict_bytes": 152,
+  "slots_objeto_bytes": 64
+ },
+ "acesso_ns": {
+  "atributo_simples": 22.782236999773886,
+  "atributo_slots": 22.55331449850928,
+  "property": 34.26974250032799,
+  "escrita_simples": 42.46595899894601,
+  "escrita_slots": 44.611436998820864,
+  "referencia_lambda_vazia": 17.80992400017567
+ },
+ "validacao_ns": {
+  "mexer_nos_campos": 47.15449799550697,
+  "withdraw_com_regra": 186.57180399168283
+ },
+ "historico": {
+  "10": {
+   "copia_tuple_ns": 55.05285007529892,
+   "iter_ns": 57.031249889405444
+  },
+  "1000": {
+   "copia_tuple_ns": 845.5143000901444,
+   "iter_ns": 59.233849970041774
+  },
+  "100000": {
+   "copia_tuple_ns": 80121.69499124866,
+   "iter_ns": 58.374971558805555
+  }
+ }
+}
