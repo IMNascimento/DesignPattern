@@ -5,3 +5,4 @@ Seis artigos que seguem as séries [serie-oo](../serie-oo) e [serie-gof](../seri
 | Pasta | Tema |
 |---|---|
 | [01-camadas-mvc-mvt](01-camadas-mvc-mvt) | camadas, MVC e MVT |
+| [02-monolito-microsservicos](02-monolito-microsservicos) | monólito e microsserviços |

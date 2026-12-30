@@ -1,0 +1,54 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "chamada": {
+  "metodo_em_processo_us": 0.04918639999232255,
+  "json_ida_e_volta_us": 2.835520299995551,
+  "http_keepalive_us": 146.89160250054556,
+  "http_conexao_nova_us": 314.87414600269403,
+  "cadeia_3_em_processo_us": 0.9660699200321687,
+  "cadeia_3_http_us": 482.6821787537483
+ },
+ "tempo_ate_saber": {
+  "refuse": {
+   "ms_ate_saber": 1.5332230032072403,
+   "efeito_aconteceu": false,
+   "efeito_depois_de_esperar": false
+  },
+  "crash_before": {
+   "ms_ate_saber": 2.1800249960506335,
+   "efeito_aconteceu": false,
+   "efeito_depois_de_esperar": false
+  },
+  "crash_after": {
+   "ms_ate_saber": 0.6173750007292256,
+   "efeito_aconteceu": true,
+   "efeito_depois_de_esperar": true
+  },
+  "slow": {
+   "ms_ate_saber": 200.79182799963746,
+   "efeito_aconteceu": true,
+   "efeito_depois_de_esperar": true
+  }
+ },
+ "disponibilidade_p1pct": {
+  "monolito_sucesso": 0.98997,
+  "3_servicos_sem_retry": {
+   "sucesso": 0.9702,
+   "efeitos_duplicados_por_mil_pedidos": 0.0
+  },
+  "3_servicos_retry_sem_chave": {
+   "sucesso": 1.0,
+   "efeitos_duplicados_por_mil_pedidos": 15.010000000000002
+  },
+  "3_servicos_retry_com_chave": {
+   "sucesso": 0.999995,
+   "efeitos_duplicados_por_mil_pedidos": 0.0
+  }
+ },
+ "amplificacao": {
+  "chamadas_ao_servico_morto_por_requisicao": 27
+ }
+}
