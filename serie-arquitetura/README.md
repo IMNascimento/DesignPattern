@@ -7,3 +7,4 @@ Seis artigos que seguem as séries [serie-oo](../serie-oo) e [serie-gof](../seri
 | [01-camadas-mvc-mvt](01-camadas-mvc-mvt) | camadas, MVC e MVT |
 | [02-monolito-microsservicos](02-monolito-microsservicos) | monólito e microsserviços |
 | [03-orientada-a-eventos](03-orientada-a-eventos) | arquitetura orientada a eventos |
+| [04-pipes-and-filters](04-pipes-and-filters) | pipes and filters |

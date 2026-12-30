@@ -1,0 +1,50 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "cpus": 16
+ },
+ "tempo": {
+  "n": 300000,
+  "listas_ms": 281.7043389950413,
+  "geradores_ms": 238.3861159978551,
+  "fundido_ms": 207.08588600246003,
+  "so_gerar_as_linhas_ms": 87.20778599672485
+ },
+ "memoria": {
+  "n": 200000,
+  "listas_pico_mb": 53.4054,
+  "geradores_pico_mb": 0.007599,
+  "fundido_pico_mb": 0.007382
+ },
+ "fronteiras_ns_por_elemento": {
+  "geradores_0": 15.79181000124663,
+  "map_0": 15.228143335358862,
+  "geradores_1": 24.685829994268715,
+  "map_1": 41.88468000696351,
+  "geradores_5": 66.2674266641261,
+  "map_5": 145.89073665168448,
+  "geradores_10": 120.12429666356184,
+  "map_10": 270.51336665560177,
+  "geradores_20": 209.3994966465592,
+  "map_20": 592.3976766644046
+ },
+ "paralelo": {
+  "pesada_300_sha256": {
+   "serial_ms": 1964.0118370007258,
+   "8_processos_ms": 320.2215269993758,
+   "aceleracao": 6.1332910857194
+  },
+  "leve_identidade": {
+   "serial_ms": 4.222940006002318,
+   "8_processos_ms": 12.628316995687783,
+   "aceleracao": 0.3344024391725623
+  }
+ },
+ "unix": {
+  "n": 1000000,
+  "python_filtro_ms": 74.85388500208501,
+  "grep_ms": 14.936708997993264,
+  "cat_grep_wc_ms": 15.716921996499877
+ }
+}
