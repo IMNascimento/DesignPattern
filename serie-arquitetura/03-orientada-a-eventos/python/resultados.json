@@ -1,0 +1,43 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "outbox": {
+  "pedido_sem_outbox_us": 1.554653499624692,
+  "pedido_com_outbox_us": 6.395514999894658
+ },
+ "relay": {
+  "eventos_por_s_lote_1": 16653.146920374464,
+  "eventos_por_s_lote_10": 119540.38444336336,
+  "eventos_por_s_lote_100": 320642.2901436666
+ },
+ "consumidor": {
+  "consumidor_sem_dedup_us": 34.6425346651813,
+  "consumidor_com_dedup_us": 33.99101433266575,
+  "duplicado_descartado_us": 2.766291331984879
+ },
+ "latencia_fim_a_fim": {
+  "intervalo_10ms": {
+   "media_ms": 4.643444465909852,
+   "p95_ms": 8.606438001152128,
+   "n": 30
+  },
+  "intervalo_50ms": {
+   "media_ms": 23.94765429950591,
+   "p95_ms": 45.214537996798754,
+   "n": 30
+  },
+  "intervalo_200ms": {
+   "media_ms": 98.07963760031271,
+   "p95_ms": 181.98649000260048,
+   "n": 30
+  }
+ },
+ "sinais_django": {
+  "django": "6.1.4",
+  "tres_funcoes_diretas_us": 0.18075576997944154,
+  "signal_send_3_receptores_us": 1.7842649400699884,
+  "signal_send_robust_3_receptores_us": 1.832474000111688
+ }
+}
