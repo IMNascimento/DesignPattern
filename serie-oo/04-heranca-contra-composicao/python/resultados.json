@@ -1,0 +1,43 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "profundidade": {
+  "1": {
+   "herdado_sem_sobrescrever_ns": 19.78393401077483,
+   "cadeia_de_sobrescritas_ns": 51.380014992901124,
+   "cadeia_de_composicao_ns": 43.1166950147599
+  },
+  "5": {
+   "herdado_sem_sobrescrever_ns": 22.57073599321302,
+   "cadeia_de_sobrescritas_ns": 212.2322699869983,
+   "cadeia_de_composicao_ns": 159.75154499756172
+  },
+  "10": {
+   "herdado_sem_sobrescrever_ns": 21.226650002063252,
+   "cadeia_de_sobrescritas_ns": 422.47448498528684,
+   "cadeia_de_composicao_ns": 281.433795025805
+  },
+  "20": {
+   "herdado_sem_sobrescrever_ns": 21.245150011964142,
+   "cadeia_de_sobrescritas_ns": 782.9295899864519,
+   "cadeia_de_composicao_ns": 517.0764150170726
+  }
+ },
+ "criacao": {
+  "1": {
+   "instanciar_ns": 50.36627200024668
+  },
+  "10": {
+   "instanciar_ns": 61.92893799743615
+  },
+  "20": {
+   "instanciar_ns": 77.24540799972601
+  }
+ },
+ "interface": {
+  "metodos_publicos_StackByInheritance": 13,
+  "metodos_publicos_Stack_composicao": 3
+ }
+}
