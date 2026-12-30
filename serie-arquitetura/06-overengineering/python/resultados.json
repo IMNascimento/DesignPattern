@@ -1,0 +1,107 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "niveis": {
+  "n0": {
+   "nome": "funcao",
+   "estrutura": {
+    "arquivos": 1,
+    "linhas": 6,
+    "classes": 0,
+    "funcoes_e_lambdas": 1
+   },
+   "caminho": {
+    "arquivos_percorridos": 1,
+    "chamadas_de_funcao": 1,
+    "profundidade_maxima": 1
+   },
+   "ns_por_chamada": 151.61793500737986,
+   "import_ms": 0.08092499774647877,
+   "mudanca_1_novo_tipo": {
+    "arquivos_tocados": 1,
+    "linhas_adicionadas": 2,
+    "linhas_removidas": 0
+   },
+   "mudanca_2_uso_unico": {
+    "arquivos_tocados": 1,
+    "linhas_adicionadas": 13,
+    "linhas_removidas": 1
+   },
+   "mudanca_3_persistir_usos": {
+    "arquivos_tocados": 1,
+    "linhas_adicionadas": 6,
+    "linhas_removidas": 3
+   },
+   "linhas_apos_as_duas_mudancas": 16,
+   "arquivos_apos": 1
+  },
+  "n1": {
+   "nome": "dados_e_tabela",
+   "estrutura": {
+    "arquivos": 1,
+    "linhas": 13,
+    "classes": 1,
+    "funcoes_e_lambdas": 3
+   },
+   "caminho": {
+    "arquivos_percorridos": 1,
+    "chamadas_de_funcao": 2,
+    "profundidade_maxima": 2
+   },
+   "ns_por_chamada": 200.47708501806483,
+   "import_ms": 10.790454995003529,
+   "mudanca_1_novo_tipo": {
+    "arquivos_tocados": 1,
+    "linhas_adicionadas": 3,
+    "linhas_removidas": 1
+   },
+   "mudanca_2_uso_unico": {
+    "arquivos_tocados": 1,
+    "linhas_adicionadas": 6,
+    "linhas_removidas": 2
+   },
+   "mudanca_3_persistir_usos": {
+    "arquivos_tocados": 1,
+    "linhas_adicionadas": 5,
+    "linhas_removidas": 3
+   },
+   "linhas_apos_as_duas_mudancas": 19,
+   "arquivos_apos": 1
+  },
+  "n2": {
+   "nome": "camadas_de_livro",
+   "estrutura": {
+    "arquivos": 6,
+    "linhas": 74,
+    "classes": 11,
+    "funcoes_e_lambdas": 15
+   },
+   "caminho": {
+    "arquivos_percorridos": 5,
+    "chamadas_de_funcao": 7,
+    "profundidade_maxima": 4
+   },
+   "ns_por_chamada": 1045.2620499927434,
+   "import_ms": 11.835514000267722,
+   "mudanca_1_novo_tipo": {
+    "arquivos_tocados": 3,
+    "linhas_adicionadas": 13,
+    "linhas_removidas": 1
+   },
+   "mudanca_2_uso_unico": {
+    "arquivos_tocados": 4,
+    "linhas_adicionadas": 32,
+    "linhas_removidas": 7
+   },
+   "mudanca_3_persistir_usos": {
+    "arquivos_tocados": 2,
+    "linhas_adicionadas": 16,
+    "linhas_removidas": 2
+   },
+   "linhas_apos_as_duas_mudancas": 101,
+   "arquivos_apos": 6
+  }
+ }
+}

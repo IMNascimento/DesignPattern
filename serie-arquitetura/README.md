@@ -9,3 +9,4 @@ Seis artigos que seguem as séries [serie-oo](../serie-oo) e [serie-gof](../seri
 | [03-orientada-a-eventos](03-orientada-a-eventos) | arquitetura orientada a eventos |
 | [04-pipes-and-filters](04-pipes-and-filters) | pipes and filters |
 | [05-ddd](05-ddd) | DDD, agregados e concorrência otimista |
+| [06-overengineering](06-overengineering) | overengineering |
