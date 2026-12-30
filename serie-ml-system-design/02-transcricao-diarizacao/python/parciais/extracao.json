@@ -1,0 +1,43 @@
+{
+ "load_average_inicio": [
+  1.49951171875,
+  2.47119140625,
+  5.04248046875
+ ],
+ "extracao": {
+  "wav_5min": {
+   "tamanho_mb": 9.962888,
+   "audio_s": 311.338875,
+   "tempo_s": 0.12235605099704117,
+   "vezes_tempo_real": 2544.5319006538452
+  },
+  "mp4_leve_320x180": {
+   "tamanho_mb": 2.639928,
+   "audio_s": 300.032,
+   "tempo_s": 0.15776412800187245,
+   "vezes_tempo_real": 1901.7757952963743
+  },
+  "mp4_720p30": {
+   "tamanho_mb": 107.088276,
+   "audio_s": 300.032,
+   "tempo_s": 0.1670504420035286,
+   "vezes_tempo_real": 1796.0563073138258
+  },
+  "mp4_720p30_decodificando_o_video_tambem": {
+   "tempo_s": 3.569479177996982,
+   "vezes_tempo_real": 84.0458747733459
+  }
+ },
+ "vad_silero_isolado": {
+  "audio_s": 311.338875,
+  "tempo_s": 0.6183628530052374,
+  "vezes_tempo_real": 503.4889684703667,
+  "trechos": 77,
+  "fala_s": 285.664
+ },
+ "load_average_fim": [
+  3.662109375,
+  2.90087890625,
+  5.1552734375
+ ]
+}

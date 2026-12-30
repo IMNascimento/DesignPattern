@@ -10,11 +10,11 @@ SEG_INT8 = SEG_DIR / "sherpa-onnx-pyannote-segmentation-3-0" / "model.int8.onnx"
 
 
 def criar(threads: int = 4, num_clusters: int = -1, limiar: float = 0.5, provider: str = "cpu",
-          int8: bool = False, min_on: float = 0.3, min_off: float = 0.5):
+          int8: bool = False, min_on: float = 0.3, min_off: float = 0.5, shift: float = 0.1):
     """Cria o diarizador. ``num_clusters=-1`` estima o número de locutores pelo ``limiar``."""
     cfg = so.OfflineSpeakerDiarizationConfig(
         segmentation=so.OfflineSpeakerSegmentationModelConfig(
-            pyannote=so.OfflineSpeakerSegmentationPyannoteModelConfig(model=str(SEG_INT8 if int8 else SEG_MODEL)),
+            pyannote=so.OfflineSpeakerSegmentationPyannoteModelConfig(model=str(SEG_INT8 if int8 else SEG_MODEL), window_shift_ratio=shift),
             num_threads=threads, provider=provider),
         embedding=so.SpeakerEmbeddingExtractorConfig(model=str(EMB_ONNX), num_threads=threads, provider=provider),
         clustering=so.FastClusteringConfig(num_clusters=num_clusters, threshold=limiar),

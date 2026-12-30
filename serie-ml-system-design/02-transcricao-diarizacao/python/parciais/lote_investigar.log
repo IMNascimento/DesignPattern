@@ -1,0 +1,9 @@
+{'variante': 'sequencial, sem VAD', 'wer': 0.04655172413793104, 'S': 45, 'D': 4, 'I': 5, 'x_tempo_real': 102.75350887806965}
+{'variante': 'lote 8, VAD padrão do lote', 'wer': 0.04310344827586207, 'S': 40, 'D': 5, 'I': 5, 'x_tempo_real': 176.8231299682796}
+{'variante': 'lote 8, sem timestamps=False', 'wer': 0.09137931034482759, 'S': 42, 'D': 59, 'I': 5, 'x_tempo_real': 174.66863116137628}
+{'variante': 'lote 8, palavras (word_timestamps)', 'wer': 0.04310344827586207, 'S': 40, 'D': 5, 'I': 5, 'x_tempo_real': 165.4719322853806}
+{'variante': 'lote 8, VAD com silêncio mínimo 160 ms', 'wer': 0.04310344827586207, 'S': 40, 'D': 5, 'I': 5, 'x_tempo_real': 179.68897176311927}
+{'variante': 'lote 8, VAD com silêncio mínimo 500 ms', 'wer': 0.04224137931034483, 'S': 40, 'D': 3, 'I': 6, 'x_tempo_real': 170.50598185031416}
+{'variante': 'lote 8, VAD com silêncio mínimo 1000 ms', 'wer': 0.04310344827586207, 'S': 40, 'D': 4, 'I': 6, 'x_tempo_real': 168.97258758117803}
+{'variante': 'lote 8, VAD threshold 0,3', 'wer': 0.07931034482758621, 'S': 40, 'D': 46, 'I': 6, 'x_tempo_real': 174.33463839753983}
+{'variante': 'lote 8, sem condicionar no anterior', 'wer': 0.04310344827586207, 'S': 40, 'D': 5, 'I': 5, 'x_tempo_real': 176.9221174870615}

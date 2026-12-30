@@ -1,0 +1,180 @@
+{
+ "load_average_inicio": [
+  7.8818359375,
+  7.8408203125,
+  7.59423828125
+ ],
+ "degradacao": [
+  {
+   "variante": "original",
+   "wer_small": 0.04310344827586207,
+   "wer_large-v3": 0.02413793103448276,
+   "der": 0.0710242264331974,
+   "perdida": 0.058215399376349244,
+   "falso_alarme": 0.0018949388342528184,
+   "confusao": 0.010913888222595345,
+   "locutores_real_estimado": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "variante": "8 kHz",
+   "wer_small": 0.04913793103448276,
+   "wer_large-v3": 0.026724137931034484,
+   "der": 0.1499640201487167,
+   "perdida": 0.07910769968817463,
+   "falso_alarme": 0.001559126888942192,
+   "confusao": 0.0692971935715999,
+   "locutores_real_estimado": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ]
+   ]
+  },
+  {
+   "variante": "ruido SNR 10 dB",
+   "wer_small": 0.08017241379310344,
+   "wer_large-v3": 0.039655172413793106,
+   "der": 0.1746941712640921,
+   "perdida": 0.055504917246342045,
+   "falso_alarme": 0.005540897097625328,
+   "confusao": 0.1136483569201247,
+   "locutores_real_estimado": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "variante": "ruido SNR 0 dB",
+   "wer_small": 0.253448275862069,
+   "wer_large-v3": 0.17327586206896553,
+   "der": 0.14089709762532981,
+   "perdida": 0.047397457423842645,
+   "falso_alarme": 0.0082993523626769,
+   "confusao": 0.08520028783881027,
+   "locutores_real_estimado": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ]
+   ]
+  }
+ ],
+ "entradas_quebradas": [
+  {
+   "arquivo": "bom_60s.wav",
+   "ok": true,
+   "erro": null,
+   "segundos": 3.2990071773529053,
+   "audio_s": 60.0,
+   "palavras": 174,
+   "locutores_segmentos": 8
+  },
+  {
+   "arquivo": "curto_0_5s.wav",
+   "ok": true,
+   "erro": null,
+   "segundos": 0.1302506923675537,
+   "audio_s": 0.5,
+   "palavras": 2,
+   "locutores_segmentos": 1
+  },
+  {
+   "arquivo": "estereo_48k.wav",
+   "ok": true,
+   "erro": null,
+   "segundos": 3.3079311847686768,
+   "audio_s": 60.0,
+   "palavras": 174,
+   "locutores_segmentos": 8
+  },
+  {
+   "arquivo": "lixo.mp3",
+   "ok": true,
+   "erro": null,
+   "segundos": 0.08463931083679199,
+   "audio_s": 0.1045,
+   "palavras": 0,
+   "locutores_segmentos": 0
+  },
+  {
+   "arquivo": "mp4_truncado.mp4",
+   "ok": false,
+   "erro": "RuntimeError: ffmpeg falhou: Error opening input files: Invalid data found when processing input",
+   "segundos": 0.03803133964538574,
+   "audio_s": null,
+   "palavras": null,
+   "locutores_segmentos": null
+  },
+  {
+   "arquivo": "ruido_60s.wav",
+   "ok": true,
+   "erro": null,
+   "segundos": 0.5987527370452881,
+   "audio_s": 60.0,
+   "palavras": 0,
+   "locutores_segmentos": 0
+  },
+  {
+   "arquivo": "silencio_60s.wav",
+   "ok": true,
+   "erro": null,
+   "segundos": 0.5939552783966064,
+   "audio_s": 60.0,
+   "palavras": 0,
+   "locutores_segmentos": 0
+  },
+  {
+   "arquivo": "vazio.wav",
+   "ok": false,
+   "erro": "RuntimeError: ffmpeg falhou: Error opening input files: Invalid data found when processing input",
+   "segundos": 0.03443551063537598,
+   "audio_s": null,
+   "palavras": null,
+   "locutores_segmentos": null
+  }
+ ],
+ "load_average_fim": [
+  6.83251953125,
+  7.404296875,
+  7.4580078125
+ ]
+}

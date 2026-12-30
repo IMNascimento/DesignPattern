@@ -1,0 +1,57 @@
+{
+ "load_average_inicio": [
+  1.49951171875,
+  2.47119140625,
+  5.04248046875
+ ],
+ "extracao": {
+  "wav_5min": {
+   "tamanho_mb": 9.962888,
+   "audio_s": 311.338875,
+   "tempo_s": 0.12235605099704117,
+   "vezes_tempo_real": 2544.5319006538452
+  },
+  "mp4_leve_320x180": {
+   "tamanho_mb": 2.639928,
+   "audio_s": 300.032,
+   "tempo_s": 0.15776412800187245,
+   "vezes_tempo_real": 1901.7757952963743
+  },
+  "mp4_720p30": {
+   "tamanho_mb": 107.088276,
+   "audio_s": 300.032,
+   "tempo_s": 0.1670504420035286,
+   "vezes_tempo_real": 1796.0563073138258
+  },
+  "mp4_720p30_decodificando_o_video_tambem": {
+   "tempo_s": 3.569479177996982,
+   "vezes_tempo_real": 84.0458747733459
+  }
+ },
+ "vad_silero_isolado": {
+  "audio_s": 311.338875,
+  "tempo_s": 0.6183628530052374,
+  "vezes_tempo_real": 503.4889684703667,
+  "trechos": 77,
+  "fala_s": 285.664
+ },
+ "load_average_fim": [
+  3.662109375,
+  2.90087890625,
+  5.1552734375
+ ]
+}
+{'variante': 'original', 'wer_small': 0.04310344827586207, 'wer_large-v3': 0.02413793103448276, 'der': 0.11470376589110097, 'perdida': 0.06082993523626768, 'falso_alarme': 0.0016550731590309427, 'confusao': 0.05221875749580235, 'locutores_real_estimado': [(2, 3), (3, 5), (4, 4)]}
+{'variante': '8 kHz', 'wer_small': 0.04913793103448276, 'wer_large-v3': 0.026724137931034484, 'der': 0.09788918205804749, 'perdida': 0.07841208923003117, 'falso_alarme': 0.00016790597265531302, 'confusao': 0.019309186855360996, 'locutores_real_estimado': [(2, 2), (3, 3), (4, 4)]}
+{'variante': 'ruido SNR 10 dB', 'wer_small': 0.08017241379310344, 'wer_large-v3': 0.039655172413793106, 'der': 0.18498440873111058, 'perdida': 0.05922283521228111, 'falso_alarme': 0.0036939313984168864, 'confusao': 0.12206764212041257, 'locutores_real_estimado': [(2, 4), (3, 5), (4, 5)]}
+{'variante': 'ruido SNR 0 dB', 'wer_small': 0.253448275862069, 'wer_large-v3': 0.17327586206896553, 'der': 0.17145598464859674, 'perdida': 0.05214679779323578, 'falso_alarme': 0.009402734468697528, 'confusao': 0.10990645238666347, 'locutores_real_estimado': [(2, 4), (3, 5), (4, 5)]}
+Traceback (most recent call last):
+  File "/home/windows/Documentos/code/python/DesignPattern/serie-ml-system-design/02-transcricao-diarizacao/python/robustez_bench.py", line 103, in <module>
+    out["entradas_quebradas"] = entradas_quebradas()
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/windows/Documentos/code/python/DesignPattern/serie-ml-system-design/02-transcricao-diarizacao/python/robustez_bench.py", line 94, in entradas_quebradas
+    res.append({"arquivo": n, "ok": r["ok"], "erro": r.get("erro"), "segundos": time.time() - t0, "audio_s": r.get("audio_s"), "palavras": r.get("palavras"), "locutores_segmentos": r.get("segmentos")})
+                                    ~^^^^^^
+KeyError: 'ok'
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
