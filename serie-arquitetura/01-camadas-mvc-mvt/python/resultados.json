@@ -1,0 +1,50 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "django": "6.1.4",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "desenhos_100_pedidos": {
+  "A_ingenua": {
+   "consultas": 102,
+   "us_por_requisicao": 17506.577575113624
+  },
+  "A2_otimizada": {
+   "consultas": 3,
+   "us_por_requisicao": 4792.743226668487
+  },
+  "B_camadas": {
+   "consultas": 3,
+   "us_por_requisicao": 4849.478933319915
+  },
+  "C_modelo_gordo": {
+   "consultas": 2,
+   "us_por_requisicao": 2130.1428866960728
+  }
+ },
+ "desenhos_1_pedido": {
+  "A_ingenua": {
+   "consultas": 3,
+   "us_por_requisicao": 606.391350083868
+  },
+  "A2_otimizada": {
+   "consultas": 3,
+   "us_por_requisicao": 671.5305399848148
+  },
+  "B_camadas": {
+   "consultas": 3,
+   "us_por_requisicao": 667.067953327205
+  },
+  "C_modelo_gordo": {
+   "consultas": 2,
+   "us_por_requisicao": 620.2219666738529
+  }
+ },
+ "infra": {
+  "view_direta_us": 4.736600349860964,
+  "resolver_url_us": 7.316835700112279,
+  "handler_ping_com_0_middlewares_us": 15.754437999567017,
+  "handler_ping_com_3_middlewares_us": 16.56444139953237,
+  "handler_ping_com_10_middlewares_us": 18.049203799455427
+ }
+}
