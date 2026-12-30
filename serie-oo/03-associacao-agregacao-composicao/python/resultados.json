@@ -1,0 +1,34 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "ciclo_forte": {
+  "n_pedidos": 50000,
+  "itens_por_pedido": 3,
+  "criar_ms": 398.9277019936708,
+  "memoria_viva_mb": 27.201088,
+  "memoria_apos_del_sem_gc_mb": 26.7568,
+  "gc_collect_ms": 96.58663599839201,
+  "objetos_que_o_gc_coletou": 249995,
+  "memoria_apos_gc_mb": 0.000755
+ },
+ "ciclo_fraco": {
+  "n_pedidos": 50000,
+  "itens_por_pedido": 3,
+  "criar_ms": 427.3400579986628,
+  "memoria_viva_mb": 31.201136,
+  "memoria_apos_del_sem_gc_mb": 0.005335,
+  "gc_collect_ms": 1.3118989954818971,
+  "objetos_que_o_gc_coletou": 0,
+  "memoria_apos_gc_mb": 0.000807
+ },
+ "acesso_ns": {
+  "pai_referencia_forte": 23.210042498249095,
+  "pai_weakref": 39.80967250026879
+ },
+ "criar_ns": {
+  "pedido_com_3_itens_forte": 727.8760599729139,
+  "pedido_com_3_itens_fraco": 909.4040200579911
+ }
+}

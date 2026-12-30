@@ -6,3 +6,4 @@ Sete artigos que antecedem a [série dos 23 padrões do GoF](../serie-gof). Cada
 |---|---|
 | [01-objeto-estado-encapsulamento](01-objeto-estado-encapsulamento) | objeto, estado e encapsulamento |
 | [02-abstracao-e-interface](02-abstracao-e-interface) | abstração e interface |
+| [03-associacao-agregacao-composicao](03-associacao-agregacao-composicao) | associação, agregação e composição |
