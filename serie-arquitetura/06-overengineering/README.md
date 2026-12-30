@@ -1,7 +1,7 @@
 # 06. Overengineering com números
 
 Código do artigo "Overengineering com números: o mesmo cupom em três níveis de estrutura e o que cada um custou".
-O mesmo cupom de desconto em função, tabela de dados e camadas de livro (nove versões ao todo, com três mudanças aplicadas), medindo linhas, arquivos, caminho da chamada, tempo e custo de cada mudança, em Python e TypeScript.
+O mesmo cupom de desconto em função, tabela de dados e camadas de livro (doze versões ao todo, com três mudanças aplicadas), medindo linhas, arquivos, caminho da chamada, tempo e custo de cada mudança, em Python e TypeScript.
 
 ## Python (3.12)
 

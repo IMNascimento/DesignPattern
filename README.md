@@ -6,3 +6,5 @@ DesignPattern PHP
 Código dos artigos sobre os 23 padrões do GoF, com testes e medições: [serie-gof](serie-gof).
 
 Os sete artigos de orientação a objetos que antecedem os padrões (encapsulamento, abstração, composição, herança, polimorfismo, acoplamento e igualdade): [serie-oo](serie-oo).
+
+Os seis artigos de arquitetura de software com medição (camadas e MVC, microsserviços, eventos, pipes and filters, DDD e overengineering): [serie-arquitetura](serie-arquitetura).
