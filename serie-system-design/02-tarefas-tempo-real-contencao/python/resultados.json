@@ -1,0 +1,125 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "cpus": 16
+ },
+ "tarefas": {
+  "submit_us": 0.5582371800846886,
+  "trabalho_sincrono_ms": 50.0,
+  "jobs_por_s_io_10ms": {
+   "1": 98.47263390944205,
+   "2": 197.31150447218386,
+   "4": 393.7315317932838,
+   "8": 780.9547350407938,
+   "16": 1505.126630681135
+  },
+  "jobs_por_s_cpu": {
+   "serial": 927.4895213543447,
+   "4_threads": 679.3239291508587,
+   "4_processos": 3325.4632438633325,
+   "8_threads": 877.6350597842007,
+   "8_processos": 5501.015754198414
+  }
+ },
+ "tempo_real": {
+  "polling_1s": {
+   "eventos_recebidos": 40,
+   "media_ms": 518.4603362256894,
+   "p95_ms": 934.0492080009426,
+   "requisicoes_http": 10
+  },
+  "polling_100ms": {
+   "eventos_recebidos": 40,
+   "media_ms": 49.32875602480635,
+   "p95_ms": 97.16435200243723,
+   "requisicoes_http": 82
+  },
+  "long_polling": {
+   "eventos_recebidos": 40,
+   "media_ms": 0.6091649751397199,
+   "p95_ms": 0.8579709974583238,
+   "requisicoes_http": 40
+  },
+  "sse": {
+   "eventos_recebidos": 40,
+   "media_ms": 0.3587424753277446,
+   "p95_ms": 0.46112700511002913,
+   "requisicoes_http": 1
+  },
+  "publicar_para_1000_clientes_em_10_servidores_us": 17.728353341226466
+ },
+ "contencao": {
+  "estoque_20_8_threads_x_10_tentativas": {
+   "naive": {
+    "vendidos": 80,
+    "estoque_final": 10,
+    "tentativas_extras": 0
+   },
+   "pessimistic": {
+    "vendidos": 20,
+    "estoque_final": 0,
+    "tentativas_extras": 0
+   },
+   "atomic": {
+    "vendidos": 20,
+    "estoque_final": 0,
+    "tentativas_extras": 0
+   },
+   "optimistic": {
+    "vendidos": 20,
+    "estoque_final": 0,
+    "tentativas_extras": 36
+   }
+  },
+  "vazao_200_compras_estoque_grande": {
+   "2_threads": {
+    "pessimistic": {
+     "compras_por_s": 248.86355090669596,
+     "retries_por_compra": 0.0
+    },
+    "atomic": {
+     "compras_por_s": 313.7504750673703,
+     "retries_por_compra": 0.0
+    },
+    "optimistic": {
+     "compras_por_s": 268.0552137606005,
+     "retries_por_compra": 0.055
+    }
+   },
+   "8_threads": {
+    "pessimistic": {
+     "compras_por_s": 177.58872077163045,
+     "retries_por_compra": 0.0
+    },
+    "atomic": {
+     "compras_por_s": 238.43163191904526,
+     "retries_por_compra": 0.0
+    },
+    "optimistic": {
+     "compras_por_s": 200.7217901380913,
+     "retries_por_compra": 0.305
+    }
+   },
+   "32_threads": {
+    "pessimistic": {
+     "compras_por_s": 69.50421824817501,
+     "retries_por_compra": 0.0
+    },
+    "atomic": {
+     "compras_por_s": 195.24054655809147,
+     "retries_por_compra": 0.0
+    },
+    "optimistic": {
+     "compras_por_s": 127.8773999296583,
+     "retries_por_compra": 0.71875
+    }
+   }
+  }
+ },
+ "workflow": {
+  "fluxo_de_5_passos_memoria_us": 37.56901733140694,
+  "fluxo_de_5_passos_disco_us": 21437.87106666423,
+  "fluxo_de_5_passos_sem_persistir_us": 1.1200143799942452
+ }
+}
