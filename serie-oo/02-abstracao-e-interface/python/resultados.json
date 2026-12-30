@@ -1,0 +1,29 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "chamada_ns": {
+  "funcao_direta": 34.87976400356274,
+  "metodo_classe_comum": 41.78490499907639,
+  "metodo_via_abc": 41.40728699712781,
+  "metodo_estrutural": 42.30427099537337,
+  "camadas_1": 62.98153600073419,
+  "camadas_3": 128.2349380053347,
+  "camadas_5": 177.9048759926809,
+  "camadas_10": 273.79484599805437
+ },
+ "checagem_ns": {
+  "isinstance_classe_comum": 30.152760002238214,
+  "isinstance_abc_nominal": 165.19026300375117,
+  "isinstance_protocol_runtime": 294.8641499824589,
+  "hasattr": 62.240357001428485
+ },
+ "repositorio": {
+  "n": 1000,
+  "memoria_um_a_um_us": 63.81511499057523,
+  "memoria_get_many_us": 63.3724900035304,
+  "sqlite_um_a_um_us": 1511.460249821539,
+  "sqlite_get_many_us": 784.7129199944902
+ }
+}
