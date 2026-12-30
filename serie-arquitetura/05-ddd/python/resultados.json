@@ -1,0 +1,32 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "adicionar_item_ms": {
+  "10": {
+   "agregado_load_add_save_ms": 0.18360638001468033,
+   "separado_ms": 0.02270553999551339
+  },
+  "1000": {
+   "agregado_load_add_save_ms": 1.9285280899930513,
+   "separado_ms": 0.1742165999894496
+  },
+  "20000": {
+   "agregado_load_add_save_ms": 35.7786516333969,
+   "separado_ms": 2.7945957001065835
+  }
+ },
+ "bloqueio": {
+  "salvar_pedido_pequeno_sem_versao_us": 5.983517999993637,
+  "salvar_pedido_pequeno_com_versao_us": 6.193658002302982
+ },
+ "acl": {
+  "traducao_us": 0.3176635799900396
+ },
+ "linhas_de_codigo": {
+  "Order_agregado": 33,
+  "OrderRepository": 30,
+  "add_item_separate_funcao": 12
+ }
+}
