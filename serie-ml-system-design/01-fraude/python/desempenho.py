@@ -1,7 +1,7 @@
-"""Medições de desempenho do artigo 1 (tempo, memória, escala). Rode com a máquina parada: python desempenho.py (gera desempenho.json)."""
-import json, multiprocessing as mp, os, platform, subprocess, sys, time
+"""Latência por transação, lote e escala por processos (gera desempenho.json). Treino e HTTP estão em desempenho2.py. Rode com a máquina parada."""
+import json, multiprocessing as mp, os, platform, time
 import numpy as np
-import psutil
+
 
 import fraude as F
 
@@ -39,21 +39,6 @@ def escala_de_processos(model_path, batch):
     return out
 
 
-def http(model_path, thr, workers, conns=64, secs=8):
-    port = 18900 + workers
-    srv = subprocess.Popen([sys.executable, os.path.join(HERE, "servir.py"), str(port), str(workers), model_path, str(thr)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    try:
-        time.sleep(3.0)
-        r = subprocess.run(["node", "--experimental-strip-types", "--no-warnings", os.path.join(TS, "carga.ts"), f"http://127.0.0.1:{port}/score", str(conns), str(secs)], capture_output=True, text=True, timeout=secs + 60)
-        res = json.loads(r.stdout.strip().splitlines()[-1])
-        kids = [c for c in psutil.Process(srv.pid).children(recursive=True)]
-        res["rss_mb_por_worker"] = float(np.mean([c.memory_info().rss for c in kids]) / 1e6) if kids else None
-        return res
-    finally:
-        srv.terminate(); srv.wait()
-        subprocess.run(["pkill", "-f", f"servir.py {port}"], check=False)
-
-
 if __name__ == "__main__":
     out = {"ambiente": {"python": platform.python_version(), "cpus": os.cpu_count(), "carga_inicial": os.getloadavg()}}
     df = F.load(); tr, va, te = F.time_split(df)
@@ -79,14 +64,7 @@ if __name__ == "__main__":
         t = med(lambda: xb.inplace_predict(Xb), n=max(30, 3000 // b))
         out["lote_xgboost_1_thread_linhas_por_s"][str(b)] = b / (t["mediana_us"] / 1e6)
     out["escala_de_processos_linhas_por_s"] = {"lote_1": escala_de_processos(xpath, 1), "lote_100": escala_de_processos(xpath, 100)}
-    out["treino_s"] = {}
-    for nj in (1, 4, 16):
-        t0 = time.perf_counter(); F.make_xgb(n_jobs=nj).fit(Xtr, ytr); out["treino_s"][f"{nj}_threads"] = time.perf_counter() - t0
-    for rep in (4, 10):
-        Xr, yr = np.tile(Xtr, (rep, 1)), np.tile(ytr, rep)
-        t0 = time.perf_counter(); F.make_xgb(n_jobs=16).fit(Xr, yr); out["treino_s"][f"16_threads_dados_x{rep}_repetidos"] = time.perf_counter() - t0
-    thr = 0.03
-    out["http_http_server_minimo"] = {str(w): http(xpath, thr, w) for w in (1, 2, 4, 8)}
+    # tempo de treino e servidor HTTP: ver desempenho2.py (medidos de novo, com mais repetições e 2 geradores de carga)
     out["ambiente"]["carga_final"] = os.getloadavg()
     json.dump(out, open("desempenho.json", "w"), indent=1, ensure_ascii=False)
     print(json.dumps(out, indent=1, ensure_ascii=False))

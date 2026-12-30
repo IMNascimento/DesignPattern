@@ -12,7 +12,7 @@ async function loop(): Promise<void> {
   while (performance.now() < end) {
     const t0 = performance.now();
     try {
-      const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body });
+      const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body, signal: AbortSignal.timeout(5000) });
       await r.json();
       lat.push(performance.now() - t0);
     } catch {

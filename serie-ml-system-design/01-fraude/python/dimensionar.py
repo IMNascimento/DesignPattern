@@ -16,9 +16,17 @@ def tabela(t_servidor: float, cargas=(100, 1_000, 10_000, 50_000)):
     return {str(a): {f"k{k}": {f"u{int(u * 100)}": servidores(a, k, t_servidor, u) for u in U} for k in K} for a in cargas}
 
 
+def referencia():
+    """Vazão por servidor de referência, tirada das medições: HTTP mínimo (melhor número de workers) e modelo em lote (16 processos, lote 100)."""
+    http = json.load(open("desempenho2_http.json"))["http"]
+    melhor = max(http.items(), key=lambda kv: kv[1]["rps_total"])
+    lote = json.load(open("desempenho.json"))["escala_de_processos_linhas_por_s"]["lote_100"]["16"]
+    return {"http_workers": int(melhor[0]), "http_tx_por_s": melhor[1]["rps_total"], "lote_tx_por_s": lote}
+
+
 if __name__ == "__main__":
-    d = json.load(open("desempenho.json"))
-    h = d["http_http_server_minimo"]
-    melhor = max(h.values(), key=lambda r: r["rps"])
-    print("melhor HTTP medido (transações/s por servidor de referência):", round(melhor["rps"]))
-    print(json.dumps(tabela(melhor["rps"]), indent=1))
+    ref = referencia()
+    print(json.dumps(ref, indent=1))
+    out = {"referencia": ref, "http": tabela(ref["http_tx_por_s"], (100, 1_000, 10_000, 50_000, 100_000)), "lote": tabela(ref["lote_tx_por_s"], (1_000_000, 10_000_000, 100_000_000))}
+    json.dump(out, open("dimensionamento.json", "w"), indent=1)
+    print(json.dumps(out["http"], indent=0)[:1500])
