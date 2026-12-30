@@ -1,0 +1,29 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "criar_ns": {
+  "classe_comum": 133.26777800102718,
+  "dataclass": 154.4959460006794,
+  "dataclass_slots": 123.0794400034938,
+  "dataclass_frozen": 315.08377799764276,
+  "dataclass_frozen_slots": 301.3260599982459,
+  "namedtuple": 202.24689799943008,
+  "Money_com_validacao": 412.31671199784614
+ },
+ "alterar_ns": {
+  "mutar_campo_classe_comum": 25.353854995046277,
+  "novo_valor_via_construtor": 303.5845359991072,
+  "novo_valor_via_replace": 783.2295649859589,
+  "Money_with_cents": 894.9372499773744
+ },
+ "igualdade_hash_ns": {
+  "Money_eq_ns": 122.28400599997258,
+  "Order_eq_ns": 81.04042500053765,
+  "Money_hash_ns": 118.67115200584522,
+  "Order_hash_ns": 140.41481300228043,
+  "set_contem_Money_ns": 226.2249819978024,
+  "set_contem_tupla_ns": 49.279090999334585
+ }
+}

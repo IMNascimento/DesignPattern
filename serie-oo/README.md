@@ -10,3 +10,4 @@ Sete artigos que antecedem a [série dos 23 padrões do GoF](../serie-gof). Cada
 | [04-heranca-contra-composicao](04-heranca-contra-composicao) | herança contra composição |
 | [05-polimorfismo](05-polimorfismo) | polimorfismo |
 | [06-acoplamento-e-coesao](06-acoplamento-e-coesao) | acoplamento e coesão |
+| [07-valor-entidade-igualdade](07-valor-entidade-igualdade) | valor, entidade e igualdade |
