@@ -1,0 +1,384 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "sqlite": "3.45.1",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "cpus": 16,
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+  "load_average_inicio": [
+   1.05908203125,
+   0.98876953125,
+   1.0341796875
+  ],
+  "load_average_apos_leituras": [
+   1.0498046875,
+   0.98974609375,
+   1.033203125
+  ],
+  "load_average_apos_escritas": [
+   1.04541015625,
+   0.990234375,
+   1.03271484375
+  ],
+  "load_average_apos_particao": [
+   1.34619140625,
+   1.05712890625,
+   1.05419921875
+  ],
+  "load_average_apos_bloom": [
+   1.318359375,
+   1.05615234375,
+   1.0537109375
+  ],
+  "load_average_apos_paginacao": [
+   1.318359375,
+   1.05615234375,
+   1.0537109375
+  ],
+  "load_average_apos_ids": [
+   3.111328125,
+   1.55224609375,
+   1.22119140625
+  ],
+  "load_average_apos_arquivos": [
+   2.94189453125,
+   1.54296875,
+   1.2197265625
+  ]
+ },
+ "leituras": {
+  "consulta_sem_indice_us": 3176.325900130905,
+  "consulta_com_indice_us": 4.124700849934015,
+  "conexao_reaproveitada_us": 4.186589549863129,
+  "conexao_nova_por_consulta_us": 50.46356900129467,
+  "cache": {
+   "sem_cache": {
+    "us_por_requisicao": 4.620909050026967,
+    "taxa_de_acerto": 0.0
+   },
+   "1_por_cento": {
+    "us_por_requisicao": 1.9086767499902635,
+    "taxa_de_acerto": 0.66374
+   },
+   "10_por_cento": {
+    "us_por_requisicao": 1.1177113799931249,
+    "taxa_de_acerto": 0.829605
+   }
+  },
+  "stampede_cargas_de_40_requisicoes": {
+   "sem_protecao": 40,
+   "single_flight": 1
+  },
+  "replica_leitura_velha": {
+   "atraso_5ms": {
+    "sem_regra": 0.11666666666666667,
+    "com_leitura_do_primario": 0.0
+   },
+   "atraso_20ms": {
+    "sem_regra": 0.4166666666666667,
+    "com_leitura_do_primario": 0.0
+   },
+   "atraso_100ms": {
+    "sem_regra": 1.0,
+    "com_leitura_do_primario": 0.0
+   }
+  }
+ },
+ "escritas": {
+  "lote_eventos_por_s": {
+   "lote_1": 300.96883296917946,
+   "lote_10": 2997.334778909007,
+   "lote_100": 30245.330918775548,
+   "lote_1000": 164127.67284017312
+  },
+  "desequilibrio_8_shards": {
+   "chaves_uniformes": 1.008,
+   "chaves_enviesadas": 2.67316,
+   "enviesadas_com_sal_nas_5_mais_quentes": 1.14108,
+   "participacao_da_chave_mais_quente": 0.28488
+  },
+  "fila_produtor_400_consumidor_200_por_s": {
+   "sem_limite": {
+    "max_depth": 285,
+    "produced": 580,
+    "consumed": 295
+   },
+   "limite_20": {
+    "max_depth": 20,
+    "produced": 315,
+    "consumed": 295
+   }
+  },
+  "agregacao_local_200k_eventos": {
+   "gravacao_por_evento_ms": 279.9811770019005,
+   "agregada_ms": 59.29397800355218,
+   "gravacoes_agregadas": 10000,
+   "gravacoes_por_evento": 200000
+  }
+ },
+ "particao": {
+  "chaves": 50000,
+  "tentativas_com_nomes_de_no_diferentes": 10,
+  "ideal_fracao_movida_8_para_9": 0.1111111111111111,
+  "fracao_de_chaves_que_mudam_de_no_8_para_9": {
+   "hash_mod_n": {
+    "media": 0.88928,
+    "max": 0.88928
+   },
+   "anel_1_no_virtual": {
+    "media": 0.171202,
+    "max": 0.50434
+   },
+   "anel_10_nos_virtuais": {
+    "media": 0.100206,
+    "max": 0.13312
+   },
+   "anel_100_nos_virtuais": {
+    "media": 0.107834,
+    "max": 0.13124
+   },
+   "anel_1000_nos_virtuais": {
+    "media": 0.110202,
+    "max": 0.11482
+   }
+  },
+  "desequilibrio_8_nos": {
+   "hash_mod_n": {
+    "media": 1.02912,
+    "max": 1.02912
+   },
+   "anel_1_no_virtual": {
+    "media": 2.91176,
+    "max": 4.3752
+   },
+   "anel_10_nos_virtuais": {
+    "media": 1.497376,
+    "max": 1.68176
+   },
+   "anel_100_nos_virtuais": {
+    "media": 1.126816,
+    "max": 1.192
+   },
+   "anel_1000_nos_virtuais": {
+    "media": 1.048912,
+    "max": 1.1088
+   }
+  },
+  "busca_no_anel_8000_pontos_us": 0.8087597599660512,
+  "busca_hash_mod_us": 0.6156327998905908
+ },
+ "bloom": {
+  "n_chaves": 100000,
+  "falso_positivo": {
+   "4_bits_por_chave": {
+    "k": 3,
+    "tamanho_kb": 48.828125,
+    "real": 0.14652,
+    "teorica": 0.14689159766038104,
+    "falsos_negativos": 0
+   },
+   "8_bits_por_chave": {
+    "k": 6,
+    "tamanho_kb": 97.65625,
+    "real": 0.02134,
+    "teorica": 0.021577141463219263,
+    "falsos_negativos": 0
+   },
+   "10_bits_por_chave": {
+    "k": 7,
+    "tamanho_kb": 122.0703125,
+    "real": 0.00837,
+    "teorica": 0.008193722065862417,
+    "falsos_negativos": 0
+   },
+   "16_bits_por_chave": {
+    "k": 11,
+    "tamanho_kb": 195.3125,
+    "real": 0.000485,
+    "teorica": 0.0004587107308146284,
+    "falsos_negativos": 0
+   }
+  },
+  "chaves_inexistentes_consultadas": {
+   "consultas": 100000,
+   "leituras_ao_banco_sem_filtro": 100000,
+   "leituras_ao_banco_com_filtro_10_bits": 867,
+   "us_por_consulta_sem_filtro": 3.836109830008354,
+   "us_por_consulta_com_filtro": 1.5710528199997498
+  },
+  "checagem_no_filtro_us": {
+   "chave_ausente": 2.0316563799860887,
+   "chave_presente": 2.3667917000420857
+  }
+ },
+ "paginacao": {
+  "linhas": 1000000,
+  "tempo_para_montar_s": 1.6945572670010733,
+  "pagina_de_50_us_por_ordem_por_id": {
+   "0": {
+    "offset": 15.611200069542974,
+    "cursor": 14.987460017437115
+   },
+   "10000": {
+    "offset": 72.02080014394596,
+    "cursor": 15.569589995720888
+   },
+   "100000": {
+    "offset": 973.4521998325363,
+    "cursor": 15.941335004754364
+   },
+   "500000": {
+    "offset": 5545.671000436414,
+    "cursor": 16.240155018749647
+   },
+   "950000": {
+    "offset": 11533.759599842597,
+    "cursor": 16.4192450029077
+   }
+  },
+  "pagina_de_50_us_por_ordem_por_score_id": {
+   "0": {
+    "offset": 20.49819886451587,
+    "cursor": 20.543069986160845
+   },
+   "10000": {
+    "offset": 74.03000054182485,
+    "cursor": 60.684175005008
+   },
+   "100000": {
+    "offset": 589.4198009627871,
+    "cursor": 26.63371000380721
+   },
+   "500000": {
+    "offset": 3993.2364001288074,
+    "cursor": 44.05252999276854
+   },
+   "950000": {
+    "offset": 8025.285600160714,
+    "cursor": 25.607409988879226
+   }
+  },
+  "feed_com_mudancas_entre_paginas": {
+   "itens": 10000,
+   "tamanho_da_pagina": 100,
+   "paginas": 100,
+   "5_itens_novos_entre_paginas": {
+    "offset": {
+     "repetidos": 525,
+     "perdidos": 0
+    },
+    "cursor": {
+     "repetidos": 0,
+     "perdidos": 0
+    }
+   },
+   "3_itens_ja_vistos_apagados_entre_paginas": {
+    "offset": {
+     "repetidos": 0,
+     "perdidos": 285
+    },
+    "cursor": {
+     "repetidos": 0,
+     "perdidos": 0
+    }
+   }
+  }
+ },
+ "ids": {
+  "geracao_us_por_id": {
+   "uuid4": 1.4137169199238997,
+   "uuid7": 1.6043083400290925,
+   "snowflake": 0.6031631599762477
+  },
+  "snowflake_8_threads": {
+   "ids": 400000,
+   "unicos": 400000,
+   "threads_com_ordem_crescente": 8,
+   "ids_por_s": 521391.2654366119
+  },
+  "deslocamento_maximo_de_um_id_em_posicoes_de_1m": {
+   "uuid4_16_bytes": 999168,
+   "uuid4_texto_36": 999168,
+   "uuid7_16_bytes": 614,
+   "snowflake_8_bytes": 0,
+   "autoincremento": 0
+  },
+  "insercao_1m_linhas": {
+   "uuid4_16_bytes": {
+    "linhas_por_s": 105043.4032803195,
+    "primeiras_100k_por_s": 383565.09781708574,
+    "ultimas_100k_por_s": 71582.2083225278,
+    "arquivo_mb": 46.993408,
+    "bytes_por_linha": 46.993408
+   },
+   "uuid4_texto_36": {
+    "linhas_por_s": 81216.19844000561,
+    "primeiras_100k_por_s": 325972.3878565428,
+    "ultimas_100k_por_s": 61204.21170389874,
+    "arquivo_mb": 70.524928,
+    "bytes_por_linha": 70.524928
+   },
+   "uuid7_16_bytes": {
+    "linhas_por_s": 653554.8659512041,
+    "primeiras_100k_por_s": 684806.9845235054,
+    "ultimas_100k_por_s": 657043.2606418254,
+    "arquivo_mb": 46.83776,
+    "bytes_por_linha": 46.83776
+   },
+   "snowflake_8_bytes": {
+    "linhas_por_s": 865223.7106472639,
+    "primeiras_100k_por_s": 918241.4944357073,
+    "ultimas_100k_por_s": 892587.3901711359,
+    "arquivo_mb": 39.05536,
+    "bytes_por_linha": 39.05536
+   },
+   "autoincremento": {
+    "linhas_por_s": 824120.6329994225,
+    "primeiras_100k_por_s": 865715.9281583934,
+    "ultimas_100k_por_s": 841269.9936193433,
+    "arquivo_mb": 29.32736,
+    "bytes_por_linha": 29.32736
+   },
+   "uuid4_16_bytes_cache_200mb": {
+    "linhas_por_s": 161140.89094059583,
+    "primeiras_100k_por_s": 494711.9644584778,
+    "ultimas_100k_por_s": 108706.78303949175,
+    "arquivo_mb": 46.993408,
+    "bytes_por_linha": 46.993408
+   }
+  }
+ },
+ "arquivos": {
+  "upload_64mb_memoria": {
+   "pico_de_memoria_mb": 68.182648,
+   "mb_por_s": 700.766520333426
+  },
+  "upload_64mb_streaming": {
+   "pico_de_memoria_mb": 3.16002,
+   "mb_por_s": 1297.2716937783132
+  },
+  "tamanho_da_parte_mb_por_s": {
+   "64_kb": 371.110178950798,
+   "1024_kb": 1156.7635685485693,
+   "8192_kb": 1332.1894267924101
+  },
+  "bytes_enviados_8mb_mais_falha": {
+   "queda_em_50_por_cento": {
+    "sem_partes_mb": 12.0,
+    "em_partes_mb": 8.0
+   },
+   "queda_em_90_por_cento": {
+    "sem_partes_mb": 15.199999809265137,
+    "em_partes_mb": 8.199999809265137
+   },
+   "queda_em_99_por_cento": {
+    "sem_partes_mb": 15.919999122619629,
+    "em_partes_mb": 8.169999122619629
+   }
+  },
+  "url_assinada_us": {
+   "assinar": 1.892780959897209,
+   "verificar": 2.8046707398607396
+  }
+ }
+}

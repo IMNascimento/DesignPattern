@@ -4,5 +4,4 @@ Dois artigos que seguem as séries [serie-oo](../serie-oo) e [serie-gof](../seri
 
 | Pasta | Tema |
 |---|---|
-| [01-leituras-escritas-arquivos](01-leituras-escritas-arquivos) | system design, parte 1 (leituras, escritas e arquivos grandes) |
-| [02-tarefas-tempo-real-contencao](02-tarefas-tempo-real-contencao) | system design, parte 2 (tarefas longas, tempo real, contenção e workflow) |
+| [01-dados-guardar-achar-entregar](01-dados-guardar-achar-entregar) | como um sistema guarda, encontra e entrega dados |

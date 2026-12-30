@@ -1,0 +1,322 @@
+{
+ "dados": {
+  "transacoes": 284807,
+  "fraudes": 492,
+  "taxa_fraude_pct": 0.1727485630620034,
+  "horas_cobertas": 47.99777777777778,
+  "valor_total_fraude": 60127.97,
+  "treino": {
+   "n": 199364,
+   "fraudes": 384
+  },
+  "validacao": {
+   "n": 42721,
+   "fraudes": 56
+  },
+  "teste": {
+   "n": 42722,
+   "fraudes": 52
+  }
+ },
+ "aleatoria_contra_tempo": {
+  "lightgbm": {
+   "pr_auc_aleatoria_media": 0.6268921526385128,
+   "pr_auc_aleatoria_desvio": 0.1779229184861249,
+   "pr_auc_no_tempo": 0.7567039151231856
+  },
+  "xgboost": {
+   "pr_auc_aleatoria_media": 0.8625549698934944,
+   "pr_auc_aleatoria_desvio": 0.02083264299097362,
+   "pr_auc_no_tempo": 0.7619304362202411
+  }
+ },
+ "modelos": {
+  "regressao_logistica": {
+   "pr_auc": 0.6426758634870504,
+   "roc_auc": 0.9642898992266229,
+   "recall_com_precisao_90": 0.4230769230769231,
+   "brier": 0.0006557216260300537,
+   "pr_auc_ic95": [
+    0.5032678291726831,
+    0.7631548445077558
+   ],
+   "recall_p90_ic95": [
+    0.1949314024390244,
+    0.5714285714285714
+   ]
+  },
+  "lightgbm": {
+   "pr_auc": 0.7567039151231856,
+   "roc_auc": 0.9784279172901155,
+   "recall_com_precisao_90": 0.75,
+   "brier": 0.0003949148479686117,
+   "pr_auc_ic95": [
+    0.6389042766738029,
+    0.8639658635599065
+   ],
+   "recall_p90_ic95": [
+    0.4900206367924529,
+    0.8600116279069767
+   ]
+  },
+  "xgboost": {
+   "pr_auc": 0.7619304362202411,
+   "roc_auc": 0.9769190207495808,
+   "recall_com_precisao_90": 0.75,
+   "brier": 0.0003792051284108311,
+   "pr_auc_ic95": [
+    0.6447830429816427,
+    0.872224331263875
+   ],
+   "recall_p90_ic95": [
+    0.5813953280448914,
+    0.8596578940749169
+   ]
+  }
+ },
+ "peso_da_classe_lightgbm": {
+  "1": {
+   "pr_auc": 0.7567039151231856,
+   "roc_auc": 0.9784279172901155,
+   "recall_com_precisao_90": 0.75,
+   "brier": 0.0003949148479686117
+  },
+  "5": {
+   "pr_auc": 0.19313362936301864,
+   "roc_auc": 0.8532100106361884,
+   "recall_com_precisao_90": 0.0,
+   "brier": 0.0035051762723843525
+  },
+  "20": {
+   "pr_auc": 0.21455876060646437,
+   "roc_auc": 0.8324493879684881,
+   "recall_com_precisao_90": 0.0,
+   "brier": 0.0023253438592620813
+  },
+  "50": {
+   "pr_auc": 0.12531329056009916,
+   "roc_auc": 0.8251829784932667,
+   "recall_com_precisao_90": 0.0,
+   "brier": 0.003791957305369599
+  }
+ },
+ "peso_da_classe_xgboost": {
+  "1": {
+   "pr_auc": 0.7619304362202411,
+   "roc_auc": 0.9769190207495808,
+   "recall_com_precisao_90": 0.75,
+   "brier": 0.0003792051284108311
+  },
+  "5": {
+   "pr_auc": 0.7714106982058861,
+   "roc_auc": 0.9735532981197382,
+   "recall_com_precisao_90": 0.75,
+   "brier": 0.0003994138678535819
+  },
+  "20": {
+   "pr_auc": 0.765692446444344,
+   "roc_auc": 0.9809364352544573,
+   "recall_com_precisao_90": 0.75,
+   "brier": 0.00041097812936641276
+  },
+  "50": {
+   "pr_auc": 0.7724345793409652,
+   "roc_auc": 0.9853292711506914,
+   "recall_com_precisao_90": 0.75,
+   "brier": 0.0004433162685018033
+  }
+ },
+ "calibracao_brier": {
+  "bruto": 0.0003949148479686117,
+  "isotonica": 0.00045636689612475344,
+  "platt": 0.00040264285731709046
+ },
+ "custo": {
+  "valor_fraude_no_teste": 6168.88,
+  "revisao_1": {
+   "limiar_da_validacao": 0.0005788919734836211,
+   "sinalizadas": 61,
+   "fraudes_pegas": 39,
+   "custo_com_modelo": 2433.4,
+   "custo_sem_modelo": 6168.88,
+   "custo_revisando_tudo": 42722.0,
+   "reducao_pct": 60.55361751241717
+  },
+  "revisao_5": {
+   "limiar_da_validacao": 0.0005788919734836211,
+   "sinalizadas": 61,
+   "fraudes_pegas": 39,
+   "custo_com_modelo": 2677.4,
+   "custo_sem_modelo": 6168.88,
+   "custo_revisando_tudo": 213610.0,
+   "reducao_pct": 56.59828040098041
+  },
+  "revisao_20": {
+   "limiar_da_validacao": 0.032457840242294325,
+   "sinalizadas": 52,
+   "fraudes_pegas": 39,
+   "custo_com_modelo": 3412.4,
+   "custo_sem_modelo": 6168.88,
+   "custo_revisando_tudo": 854440.0,
+   "reducao_pct": 44.68363787267705
+  },
+  "revisao_100": {
+   "limiar_da_validacao": 0.032457840242294325,
+   "sinalizadas": 52,
+   "fraudes_pegas": 39,
+   "custo_com_modelo": 7572.4,
+   "custo_sem_modelo": 6168.88,
+   "custo_revisando_tudo": 4272200.0,
+   "reducao_pct": -22.75161779772017
+  }
+ },
+ "cascata": {
+  "limiar_estagio1": 0.0006300970809269238,
+  "fracao_enviada_ao_estagio2": 0.1966668227142924,
+  "fraudes_no_teste": 52,
+  "fraudes_enviadas": 49,
+  "pr_auc_cascata": 0.7534350178833948,
+  "pr_auc_so_lightgbm": 0.7567039151231856,
+  "recall_p90_cascata": 0.75,
+  "recall_p90_so_lightgbm": 0.75
+ },
+ "atraso_de_rotulo": {
+  "lightgbm": {
+   "0h": {
+    "fraudes_conhecidas_no_treino": 384,
+    "pr_auc": 0.7567039151231856,
+    "roc_auc": 0.9784279172901155,
+    "recall_com_precisao_90": 0.75,
+    "brier": 0.0003949148479686117
+   },
+   "6h": {
+    "fraudes_conhecidas_no_treino": 356,
+    "pr_auc": 0.27626800563597714,
+    "roc_auc": 0.7413912224405546,
+    "recall_com_precisao_90": 0.0,
+    "brier": 0.003899020124654983
+   },
+   "12h": {
+    "fraudes_conhecidas_no_treino": 285,
+    "pr_auc": 0.16010088860632588,
+    "roc_auc": 0.654395990697842,
+    "recall_com_precisao_90": 0.0,
+    "brier": 0.005177036087121076
+   },
+   "24h": {
+    "fraudes_conhecidas_no_treino": 155,
+    "pr_auc": 0.15253743360971925,
+    "roc_auc": 0.7269893277568459,
+    "recall_com_precisao_90": 0.0,
+    "brier": 0.002526463181114383
+   }
+  },
+  "xgboost": {
+   "0h": {
+    "fraudes_conhecidas_no_treino": 384,
+    "pr_auc": 0.7619304362202411,
+    "roc_auc": 0.9769190207495808,
+    "recall_com_precisao_90": 0.75,
+    "brier": 0.0003792051284108311
+   },
+   "6h": {
+    "fraudes_conhecidas_no_treino": 356,
+    "pr_auc": 0.7534577996497394,
+    "roc_auc": 0.9682717095419229,
+    "recall_com_precisao_90": 0.7307692170143127,
+    "brier": 0.00042212801054120064
+   },
+   "12h": {
+    "fraudes_conhecidas_no_treino": 285,
+    "pr_auc": 0.7429388270546056,
+    "roc_auc": 0.9651038380414991,
+    "recall_com_precisao_90": 0.692307710647583,
+    "brier": 0.0005478489329107106
+   },
+   "24h": {
+    "fraudes_conhecidas_no_treino": 155,
+    "pr_auc": 0.6903099959065865,
+    "roc_auc": 0.9400339817201782,
+    "recall_com_precisao_90": 0.5192307829856873,
+    "brier": 0.0008780841017141938
+   }
+  }
+ },
+ "deriva": {
+  "psi_maximo": 1.0139895913433592,
+  "cinco_maiores": [
+   [
+    "V1",
+    1.0139895913433592
+   ],
+   [
+    "V3",
+    0.750465530852117
+   ],
+   [
+    "V28",
+    0.5325367654867218
+   ],
+   [
+    "V11",
+    0.33937169031075737
+   ],
+   [
+    "V25",
+    0.2862704813610834
+   ]
+  ],
+  "features_com_psi_acima_de_0_1": 14,
+  "features_com_psi_acima_de_0_25": 5
+ },
+ "dia1_contra_dia2": {
+  "fraudes_dia1": 281,
+  "fraudes_dia2": 211,
+  "lightgbm": {
+   "pr_auc": 0.36752150402644884,
+   "roc_auc": 0.8027516694118728,
+   "recall_com_precisao_90": 0.0,
+   "brier": 0.001899025182351055
+  },
+  "xgboost": {
+   "pr_auc": 0.747665366116073,
+   "roc_auc": 0.9821821490302851,
+   "recall_com_precisao_90": 0.4644549787044525,
+   "brier": 0.0007745785405859351
+  }
+ },
+ "importancia_ganho_pct": [
+  [
+   "V10",
+   38.84595564684294
+  ],
+  [
+   "V14",
+   37.19320304013194
+  ],
+  [
+   "V27",
+   4.109457428552412
+  ],
+  [
+   "V16",
+   3.299984420173796
+  ],
+  [
+   "V12",
+   3.1630886426979066
+  ],
+  [
+   "V26",
+   2.4824006942048213
+  ],
+  [
+   "V28",
+   1.1733327690001067
+  ],
+  [
+   "V4",
+   1.0296173687331778
+  ]
+ ]
+}
