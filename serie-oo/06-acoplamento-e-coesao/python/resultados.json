@@ -1,0 +1,62 @@
+{
+ "ambiente": {
+  "python": "3.12.3",
+  "so": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "nossas_classes": {
+  "GodOrderManager": {
+   "metodos": 7,
+   "lcom4": 3
+  },
+  "OrderService": {
+   "metodos": 1,
+   "lcom4": 1
+  },
+  "cadeia_max_consumidores_A": 3,
+  "cadeia_max_OrderB": 1
+ },
+ "custo_ns": {
+  "cadeia_3_atributos_ns": 31.477791999350305,
+  "metodo_que_apenas_delega_ns": 49.08440250073909,
+  "dois_metodos_com_isinstance_ns": 78.29153700004099
+ },
+ "stdlib": {
+  "argparse.py:ArgumentParser": {
+   "metodos": 29,
+   "lcom4": 2
+  },
+  "argparse.py:HelpFormatter": {
+   "metodos": 26,
+   "lcom4": 2
+  },
+  "logging/__init__.py:Logger": {
+   "metodos": 25,
+   "lcom4": 3
+  },
+  "logging/__init__.py:Handler": {
+   "metodos": 16,
+   "lcom4": 6
+  },
+  "logging/__init__.py:StreamHandler": {
+   "metodos": 5,
+   "lcom4": 1
+  },
+  "http/client.py:HTTPConnection": {
+   "metodos": 25,
+   "lcom4": 2
+  },
+  "queue.py:Queue": {
+   "metodos": 14,
+   "lcom4": 1
+  },
+  "fractions.py:Fraction": {
+   "metodos": 41,
+   "lcom4": 3
+  }
+ },
+ "impacto_da_mudanca_city_para_locality": {
+  "consumidores_A_quebrados": 2,
+  "de": 3,
+  "metodos_B_alterados": 1
+ }
+}
