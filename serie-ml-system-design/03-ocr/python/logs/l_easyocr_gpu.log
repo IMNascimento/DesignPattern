@@ -1,0 +1,11 @@
+== l_easyocr_gpu espera trava 04:05:54
+inicio 04:24:44 load 11.29 16.79 13.15 1/2726 1137573
+  easyocr gpu p1 t1 lote=1 img:ruido:12: 0.43 pag/s, CER 0.0114, WER 0.0633, VRAM 3296 MB, RSS 1699 MB, load 7.0
+salvo m_l_easyocr_gpu_b1
+  easyocr gpu p1 t1 lote=4 img:ruido:12: 0.47 pag/s, CER 0.0114, WER 0.0642, VRAM 3298 MB, RSS 1668 MB, load 5.0
+salvo m_l_easyocr_gpu_b4
+  easyocr gpu p1 t1 lote=16 img:ruido:12: 0.52 pag/s, CER 0.0114, WER 0.0642, VRAM 3296 MB, RSS 1695 MB, load 4.3
+salvo m_l_easyocr_gpu_b16
+  easyocr gpu p1 t1 lote=32 img:ruido:12: 0.51 pag/s, CER 0.0114, WER 0.0642, VRAM 3296 MB, RSS 1706 MB, load 3.1
+salvo m_l_easyocr_gpu_b32
+fim 04:26:53

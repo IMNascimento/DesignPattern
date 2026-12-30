@@ -1,0 +1,9 @@
+== e_doctr_cpu_b espera trava 04:36:10
+inicio 05:00:42 load 4.51 3.35 4.50 2/2756 1194083
+  doctr cpu p2 t4 lote=None img:ruido:4: 0.25 pag/s, CER 0.0188, WER 0.0945, VRAM 0 MB, RSS 2997 MB, load 5.8
+salvo m_e_doctr_cpu_p2_t4
+  doctr cpu p4 t2 lote=None img:ruido:8: 0.27 pag/s, CER 0.0171, WER 0.0875, VRAM 0 MB, RSS 6023 MB, load 7.9
+salvo m_e_doctr_cpu_p4_t2
+  doctr cpu p8 t1 lote=None img:ruido:8: 0.27 pag/s, CER 0.0171, WER 0.0875, VRAM 0 MB, RSS 12096 MB, load 7.4
+salvo m_e_doctr_cpu_p8_t1
+fim 05:03:06

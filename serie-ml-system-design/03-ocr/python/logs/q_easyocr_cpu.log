@@ -1,0 +1,7 @@
+== q_easyocr_cpu espera trava 03:15:53
+inicio 03:22:38 load 4.45 10.67 10.74 1/2723 1058528
+  easyocr cpu p4 t2 lote=None img:limpo:12: 0.13 pag/s, CER 0.0118, WER 0.0639, VRAM 552 MB, RSS 14890 MB, load 6.9
+  easyocr cpu p4 t2 lote=None img:ruido:12: 0.13 pag/s, CER 0.0118, WER 0.0664, VRAM 552 MB, RSS 15265 MB, load 7.6
+  easyocr cpu p4 t2 lote=None img:baixa:12: 0.13 pag/s, CER 0.0142, WER 0.0746, VRAM 552 MB, RSS 15404 MB, load 7.9
+salvo m_q_easyocr_cpu
+fim 03:27:54

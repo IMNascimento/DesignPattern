@@ -1,0 +1,133 @@
+{
+ "_quando": "2026-12-30 05:26:03",
+ "_load_inicio": [
+  8.43701171875,
+  7.09130859375,
+  5.595703125
+ ],
+ "decodificacao": {
+  "limpo_png": {
+   "ms_por_pagina": 10.742464667904036,
+   "mp_por_pagina": 3.867052,
+   "ms_por_megapixel": 2.7779467842439245,
+   "megapixels_por_s": 359.9780980945503,
+   "kb_medio": 156.74312337239584
+  },
+  "limpo_jpg": {
+   "ms_por_pagina": 9.73237412593638,
+   "mp_por_pagina": 3.867052,
+   "ms_por_megapixel": 2.516742502023862,
+   "megapixels_por_s": 397.33902025965733,
+   "kb_medio": 684.0226236979166
+  },
+  "ruido_png": {
+   "ms_por_pagina": 24.59887124920594,
+   "mp_por_pagina": 3.867052,
+   "ms_por_megapixel": 6.361143126393423,
+   "megapixels_por_s": 157.20444896937417,
+   "kb_medio": 2223.102823893229
+  },
+  "ruido_jpg": {
+   "ms_por_pagina": 18.512634040841174,
+   "mp_por_pagina": 3.867052,
+   "ms_por_megapixel": 4.787273106449351,
+   "megapixels_por_s": 208.8871843665684,
+   "kb_medio": 1475.5786946614583
+  },
+  "baixa_png": {
+   "ms_por_pagina": 22.464586291486437,
+   "mp_por_pagina": 3.867052,
+   "ms_por_megapixel": 5.80922787991639,
+   "megapixels_por_s": 172.13991612503116,
+   "kb_medio": 889.5255126953125
+  },
+  "baixa_jpg": {
+   "ms_por_pagina": 5.927092498798932,
+   "mp_por_pagina": 3.867052,
+   "ms_por_megapixel": 1.5327160066114789,
+   "megapixels_por_s": 652.436586873517,
+   "kb_medio": 176.0299072265625
+  }
+ },
+ "rasterizacao": {
+  "digital": {
+   "100": {
+    "pag_s": 575.4138604903147,
+    "ms_por_pagina": 1.7378795831367218,
+    "megapixels": 0.96759
+   },
+   "150": {
+    "pag_s": 446.3598987733087,
+    "ms_por_pagina": 2.240344624927578,
+    "megapixels": 2.1762
+   },
+   "200": {
+    "pag_s": 319.81426041633455,
+    "ms_por_pagina": 3.126814916565005,
+    "megapixels": 3.866367
+   },
+   "300": {
+    "pag_s": 196.50438995815526,
+    "ms_por_pagina": 5.088944833308536,
+    "megapixels": 8.70232
+   }
+  },
+  "escaneado": {
+   "100": {
+    "pag_s": 151.8903081174558,
+    "ms_por_pagina": 6.583698541362537,
+    "megapixels": 0.96759
+   },
+   "150": {
+    "pag_s": 86.87665785549068,
+    "ms_por_pagina": 11.510571708034453,
+    "megapixels": 2.1762
+   },
+   "200": {
+    "pag_s": 58.23260548327664,
+    "ms_por_pagina": 17.172510000212544,
+    "megapixels": 3.866367
+   },
+   "300": {
+    "pag_s": 17.236370052251754,
+    "ms_por_pagina": 58.01685604152832,
+    "megapixels": 8.70232
+   }
+  }
+ },
+ "pdf": {
+  "digital": {
+   "paginas": 24,
+   "abrir_ms": 0.16506300016772002,
+   "extracao_pag_s": 878.4907468931639,
+   "extracao_us_por_pagina": 1138.3159168569061,
+   "deteccao_us_por_pagina": 1176.534499487995,
+   "deteccao_barata_us_por_pagina": 1145.5289998896963,
+   "paginas_com_texto": 24,
+   "paginas_com_texto_barata": 24,
+   "cer_extracao": 0.0,
+   "wer_extracao": 0.0
+  },
+  "escaneado": {
+   "paginas": 24,
+   "abrir_ms": 0.15165600052569062,
+   "extracao_pag_s": 18733.73981869067,
+   "extracao_us_por_pagina": 53.37962466001045,
+   "deteccao_us_por_pagina": 53.81441648448041,
+   "deteccao_barata_us_por_pagina": 34.54575016803574,
+   "paginas_com_texto": 0,
+   "paginas_com_texto_barata": 0
+  },
+  "misto": {
+   "paginas": 24,
+   "abrir_ms": 0.4996589996153489,
+   "extracao_pag_s": 1905.4026329940134,
+   "extracao_us_por_pagina": 524.8234586664088,
+   "deteccao_us_por_pagina": 514.2587500207204,
+   "deteccao_barata_us_por_pagina": 495.2219587721629,
+   "paginas_com_texto": 12,
+   "paginas_com_texto_barata": 12,
+   "deteccao_acertos": 24
+  }
+ }
+}

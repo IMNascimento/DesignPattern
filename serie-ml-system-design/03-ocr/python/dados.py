@@ -157,6 +157,18 @@ def pdf_misto(pars_digitais, jpgs_escaneados, caminho):
     return tipos, refs
 
 
+def preparar_carga(saida: Path):
+    """Pasta pequena para o gerador de carga em TypeScript: 1 PNG, 1 JPEG, 1 PDF digital de 24 paginas e 1 PDF escaneado de 3."""
+    import shutil
+    c = saida / "carga"
+    c.mkdir(exist_ok=True)
+    for n, src in (("a_pagina.png", "paginas/p01_ruido.png"), ("b_pagina.jpg", "paginas/p02_ruido.jpg"), ("c_digital_24p.pdf", "pdf/digital.pdf")):
+        shutil.copy(saida / src, c / n)
+    doc = fitz.open(saida / "pdf" / "escaneado.pdf")
+    doc.select([0, 1, 2])
+    doc.save(c / "d_escaneado_3p.pdf")
+
+
 def gerar(saida: Path):
     saida.mkdir(parents=True, exist_ok=True)
     (saida / "paginas").mkdir(exist_ok=True)
@@ -199,6 +211,7 @@ def gerar(saida: Path):
             k_esc += 1
     man["pdfs"]["misto"] = {"arquivo": "pdf/misto.pdf", "tipos": tipos, "refs": refs_full}
     (saida / "manifesto.json").write_text(json.dumps(man, ensure_ascii=False))
+    preparar_carga(saida)
     return man
 
 

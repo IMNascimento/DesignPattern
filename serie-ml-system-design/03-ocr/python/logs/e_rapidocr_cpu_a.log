@@ -1,0 +1,13 @@
+== e_rapidocr_cpu_a espera trava 03:38:18
+inicio 03:54:54 load 13.48 6.01 5.93 2/2722 1099723
+  rapidocr_semcls cpu p1 t1 lote=None img:ruido:8: 0.11 pag/s, CER 0.0410, WER 0.2906, VRAM 0 MB, RSS 785 MB, load 4.9
+salvo m_e_rapidocr_semcls_cpu_p1_t1
+  rapidocr_semcls cpu p1 t2 lote=None img:ruido:8: 0.17 pag/s, CER 0.0410, WER 0.2906, VRAM 0 MB, RSS 778 MB, load 4.1
+salvo m_e_rapidocr_semcls_cpu_p1_t2
+  rapidocr_semcls cpu p1 t4 lote=None img:ruido:8: 0.20 pag/s, CER 0.0410, WER 0.2906, VRAM 0 MB, RSS 748 MB, load 5.1
+salvo m_e_rapidocr_semcls_cpu_p1_t4
+  rapidocr_semcls cpu p1 t8 lote=None img:ruido:8: 0.21 pag/s, CER 0.0410, WER 0.2906, VRAM 0 MB, RSS 749 MB, load 8.0
+salvo m_e_rapidocr_semcls_cpu_p1_t8
+  rapidocr_semcls cpu p1 t16 lote=None img:ruido:8: 0.16 pag/s, CER 0.0410, WER 0.2906, VRAM 0 MB, RSS 756 MB, load 14.3
+salvo m_e_rapidocr_semcls_cpu_p1_t16
+fim 03:59:38

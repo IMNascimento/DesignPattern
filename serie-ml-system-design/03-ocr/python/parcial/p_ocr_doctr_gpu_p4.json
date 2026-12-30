@@ -1,0 +1,35 @@
+{
+ "_quando": "2026-12-30 04:59:49",
+ "_load_inicio": [
+  3.607421875,
+  2.9609375,
+  4.44580078125
+ ],
+ "cenario": "ocr",
+ "procs": 4,
+ "motor": "doctr",
+ "disp": "gpu",
+ "threads": 1,
+ "lote": null,
+ "dpi": 150,
+ "arquivos": 8,
+ "paginas": 192,
+ "paginas_texto": 0,
+ "paginas_ocr": 192,
+ "duracao_s": 42.39927877399896,
+ "pag_s": 4.5283789147315066,
+ "pag_min": 271.7027348838904,
+ "pag_h": 16302.164093033423,
+ "lat_arquivo_medio_s": 20.947675097126194,
+ "json_kb_por_pagina": 3.026087443033854,
+ "rss_pico_mb": 8156.23046875,
+ "vram_pico_mb": 3528,
+ "potencia_media_w": 114.6685,
+ "potencia_pico_w": 131.82,
+ "gpu_util_media": 83.57857142857142,
+ "load_fim": [
+  3.607421875,
+  2.9609375,
+  4.44580078125
+ ]
+}

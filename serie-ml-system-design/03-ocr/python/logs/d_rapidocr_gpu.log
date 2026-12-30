@@ -1,0 +1,12 @@
+== d_rapidocr_gpu espera trava 03:11:33
+inicio 03:20:26 load 8.71 14.61 11.84 1/2721 1056038
+  rapidocr gpu p1 t1 lote=None pdf:digital:100:12: 1.72 pag/s, CER 0.2936, WER 0.5050, VRAM 988 MB, RSS 1823 MB, load 8.7
+  rapidocr gpu p1 t1 lote=None pdf:digital:150:12: 1.15 pag/s, CER 0.4237, WER 0.6510, VRAM 1244 MB, RSS 1871 MB, load 7.1
+  rapidocr gpu p1 t1 lote=None pdf:digital:200:12: 1.76 pag/s, CER 0.3998, WER 0.6460, VRAM 1756 MB, RSS 1955 MB, load 6.7
+  rapidocr gpu p1 t1 lote=None pdf:digital:300:12: 1.67 pag/s, CER 0.4152, WER 0.5804, VRAM 1756 MB, RSS 1983 MB, load 5.9
+  rapidocr gpu p1 t1 lote=None pdf:escaneado:100:12: 1.75 pag/s, CER 0.2271, WER 0.8568, VRAM 1756 MB, RSS 1951 MB, load 5.5
+  rapidocr gpu p1 t1 lote=None pdf:escaneado:150:12: 1.18 pag/s, CER 0.1958, WER 0.6862, VRAM 1756 MB, RSS 2000 MB, load 4.9
+  rapidocr gpu p1 t1 lote=None pdf:escaneado:200:12: 1.84 pag/s, CER 0.1076, WER 0.4831, VRAM 1756 MB, RSS 2001 MB, load 5.6
+  rapidocr gpu p1 t1 lote=None pdf:escaneado:300:12: 1.66 pag/s, CER 0.1030, WER 0.4103, VRAM 1756 MB, RSS 2037 MB, load 5.2
+salvo m_d_rapidocr_gpu
+fim 03:21:35

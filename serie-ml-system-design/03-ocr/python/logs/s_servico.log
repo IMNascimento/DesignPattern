@@ -1,0 +1,8 @@
+== s_servico espera trava 04:13:45
+inicio 04:29:43 load 5.60 8.42 10.43 2/2733 1144509
+1 conexoes: 10.2 pag/s, p50 435 ms, p95 1238 ms, 429: 0
+4 conexoes: 25.1 pag/s, p50 910 ms, p95 2385 ms, 429: 0
+16 conexoes: 26.0 pag/s, p50 3121 ms, p95 6281 ms, 429: 0
+64 conexoes: 26.0 pag/s, p50 4107 ms, p95 10813 ms, 429: 78
+salvo s_servico_doctr_gpu_p4
+fim 04:30:47

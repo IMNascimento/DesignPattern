@@ -1,0 +1,9 @@
+== e_easyocr_cpu_a espera trava 03:28:51
+inicio 03:39:45 load 9.11 8.21 8.95 1/2721 1080243
+  easyocr cpu p1 t1 lote=None img:ruido:2: 0.03 pag/s, CER 0.0104, WER 0.0540, VRAM 138 MB, RSS 4250 MB, load 2.4
+salvo m_e_easyocr_cpu_p1_t1
+  easyocr cpu p1 t4 lote=None img:ruido:4: 0.07 pag/s, CER 0.0109, WER 0.0611, VRAM 138 MB, RSS 4309 MB, load 3.0
+salvo m_e_easyocr_cpu_p1_t4
+  easyocr cpu p1 t8 lote=None img:ruido:4: 0.09 pag/s, CER 0.0109, WER 0.0611, VRAM 138 MB, RSS 4218 MB, load 5.6
+salvo m_e_easyocr_cpu_p1_t8
+fim 03:43:54

@@ -1,0 +1,11 @@
+== g_rapidocr_gpu espera trava 04:00:35
+inicio 04:23:54 load 19.26 18.86 13.58 4/2720 1135893
+  rapidocr_semcls gpu p1 t1 lote=None img:ruido:12: 1.94 pag/s, CER 0.0398, WER 0.2854, VRAM 1770 MB, RSS 1741 MB, load 16.5
+salvo m_g_rapidocr_semcls_gpu_p1
+  rapidocr_semcls gpu p2 t1 lote=None img:ruido:12: 2.78 pag/s, CER 0.0398, WER 0.2854, VRAM 3284 MB, RSS 3338 MB, load 14.8
+salvo m_g_rapidocr_semcls_gpu_p2
+  rapidocr_semcls gpu p3 t1 lote=None img:ruido:12: 3.00 pag/s, CER 0.0398, WER 0.2854, VRAM 4798 MB, RSS 4886 MB, load 13.2
+salvo m_g_rapidocr_semcls_gpu_p3
+  rapidocr_semcls gpu p4 t1 lote=None img:ruido:12: 3.05 pag/s, CER 0.0398, WER 0.2854, VRAM 6312 MB, RSS 6521 MB, load 11.3
+salvo m_g_rapidocr_semcls_gpu_p4
+fim 04:24:44

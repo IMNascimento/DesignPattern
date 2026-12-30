@@ -1,0 +1,13 @@
+== p_digital espera trava 04:13:26
+inicio 04:29:26 load 3.01 8.10 10.36 3/2721 1143504
+digital_p1: 387.45 pag/s (2304 texto, 0 ocr), VRAM 0, potencia 37.08263157894737
+salvo p_digital_p1
+digital_p2: 748.82 pag/s (2304 texto, 0 ocr), VRAM 0, potencia 13.153
+salvo p_digital_p2
+digital_p4: 1337.90 pag/s (2304 texto, 0 ocr), VRAM 0, potencia 12.987142857142857
+salvo p_digital_p4
+digital_p8: 2328.51 pag/s (2304 texto, 0 ocr), VRAM 0, potencia 12.922
+salvo p_digital_p8
+digital_p16: 2427.47 pag/s (2304 texto, 0 ocr), VRAM 0, potencia 12.922
+salvo p_digital_p16
+fim 04:29:43

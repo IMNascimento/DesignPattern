@@ -98,5 +98,23 @@ class TestDimensionar(unittest.TestCase):
         self.assertGreater(len(dimensionar.tabela(100, 5)), 0)
 
 
+
+class TestPdfs(unittest.TestCase):
+    def test_deteccao(self):
+        import pymupdf
+        import pdfs
+        doc = pymupdf.open()
+        doc.new_page().insert_text((72, 72), "Texto digital de teste com varios caracteres", fontsize=11)
+        doc.new_page()
+        a, b = doc[0], doc[1]
+        self.assertTrue(pdfs.tem_texto(a))
+        self.assertFalse(pdfs.tem_texto(b))
+        self.assertTrue(pdfs.tem_texto_barato(a))
+        self.assertFalse(pdfs.tem_texto_barato(b))
+        arr = pdfs.rasterizar(a, 100)
+        self.assertEqual(arr.shape[2], 3)
+        self.assertAlmostEqual(arr.shape[1], 595 / 72 * 100, delta=1.5)
+
+
 if __name__ == "__main__":
     unittest.main()

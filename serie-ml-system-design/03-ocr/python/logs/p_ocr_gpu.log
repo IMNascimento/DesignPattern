@@ -1,0 +1,13 @@
+== p_ocr_gpu espera trava 04:29:43
+inicio 04:56:52 load 2.89 2.87 4.77 2/2813 1187704
+ocr_doctr_gpu_p1: 2.66 pag/s (0 texto, 96 ocr), VRAM 882, potencia 85.3785
+salvo p_ocr_doctr_gpu_p1
+ocr_doctr_gpu_p2: 3.71 pag/s (0 texto, 96 ocr), VRAM 1764, potencia 97.89290322580645
+salvo p_ocr_doctr_gpu_p2
+ocr_doctr_gpu_p3: 4.24 pag/s (0 texto, 192 ocr), VRAM 2646, potencia 109.59398648648649
+salvo p_ocr_doctr_gpu_p3
+ocr_doctr_gpu_p4: 4.53 pag/s (0 texto, 192 ocr), VRAM 3528, potencia 114.6685
+salvo p_ocr_doctr_gpu_p4
+ocr_doctr_gpu_p6: 4.30 pag/s (0 texto, 192 ocr), VRAM 5292, potencia 110.89267123287671
+salvo p_ocr_doctr_gpu_p6
+fim 05:00:42

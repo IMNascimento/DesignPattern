@@ -1,0 +1,8 @@
+== d_easyocr_gpu_dig espera trava 03:35:52
+inicio 03:43:54 load 5.58 5.61 7.61 2/2718 1086357
+  easyocr gpu p1 t1 lote=None pdf:digital:100:12: 0.82 pag/s, CER 0.0479, WER 0.1972, VRAM 1044 MB, RSS 1658 MB, load 4.3
+  easyocr gpu p1 t1 lote=None pdf:digital:150:12: 0.58 pag/s, CER 0.0198, WER 0.1016, VRAM 2658 MB, RSS 1690 MB, load 3.5
+  easyocr gpu p1 t1 lote=None pdf:digital:200:12: 0.39 pag/s, CER 0.0168, WER 0.0906, VRAM 5546 MB, RSS 1766 MB, load 2.6
+  easyocr gpu p1 t1 lote=None pdf:digital:300:12: 0.33 pag/s, CER 0.0154, WER 0.0851, VRAM 5546 MB, RSS 1813 MB, load 1.8
+salvo m_d_easyocr_gpu_dig
+fim 03:45:44

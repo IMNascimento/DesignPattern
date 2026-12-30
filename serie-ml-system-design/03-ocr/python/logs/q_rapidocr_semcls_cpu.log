@@ -1,0 +1,7 @@
+== q_rapidocr_semcls_cpu espera trava 04:23:54
+inicio 04:30:47 load 4.12 7.38 9.92 4/2747 1146414
+  rapidocr_semcls cpu p4 t2 lote=None img:limpo:12: 0.19 pag/s, CER 0.0334, WER 0.2057, VRAM 0 MB, RSS 2713 MB, load 8.5
+  rapidocr_semcls cpu p4 t2 lote=None img:ruido:12: 0.20 pag/s, CER 0.0403, WER 0.2904, VRAM 0 MB, RSS 2599 MB, load 10.0
+  rapidocr_semcls cpu p4 t2 lote=None img:baixa:12: 0.20 pag/s, CER 0.1334, WER 0.8899, VRAM 0 MB, RSS 2670 MB, load 10.3
+salvo m_q_rapidocr_semcls_cpu
+fim 04:34:13

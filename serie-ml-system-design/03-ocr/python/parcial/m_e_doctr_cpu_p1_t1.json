@@ -1,0 +1,53 @@
+{
+ "_quando": "2026-12-30 04:35:13",
+ "_load_inicio": [
+  5.1806640625,
+  7.8046875,
+  9.57958984375
+ ],
+ "resultados": [
+  {
+   "motor": "doctr",
+   "dispositivo": "cpu",
+   "spec": "img:ruido:2",
+   "procs": 1,
+   "threads_por_proc": 1,
+   "lote": null,
+   "paginas": 2,
+   "duracao_s": 36.30566574499244,
+   "pag_s": 0.055087820563539884,
+   "lat_p50_s": 18.420310606001294,
+   "lat_p95_s": 18.420310606001294,
+   "ocr_medio_s": 18.11834533700312,
+   "decod_ou_raster_medio_s": 0.033927641503396444,
+   "cer": 0.018221574344023325,
+   "wer": 0.09336332958380203,
+   "por_lingua": {
+    "en": {
+     "cer": 0.006303299962921765,
+     "wer": 0.020785219399538105,
+     "paginas": 1
+    },
+    "pt": {
+     "cer": 0.029738445001791472,
+     "wer": 0.16228070175438597,
+     "paginas": 1
+    }
+   },
+   "rss_pico_mb": 1621.640625,
+   "vram_pico_mb": 0,
+   "potencia_media_w": 11.258095238095239,
+   "potencia_pico_w": 11.39,
+   "gpu_util_media": 0.0,
+   "cpu_pct_total_medio": 9.0,
+   "hipoteses": [
+    "\"Work\" shall mean the work of authorship, whether in Source or Object form, made\navailable under the License, as indicated by a copyright notice that is included in\nor attached to the work (an example is provided in the Appendix below).\nFunctions filename(), lineno() return the filename and cumulative line number of\nthe line that has just been read; filelineno() returns its line number in the current\nfile; isfirstline() returns true iff the line just read is the first line of its file; isstdin()\nreturns true iff the line was read from sys.stdin. Function nextfile() closes the\ncurrent file So that the next iteration will read the first line from the next file (if\nany); lines not read from the file will not count towards the cumulative line count;\nthe filename is not changed until after the first line of the next file has been read.\nFunction close() closes the sequence.\nTo implement a service, you must derive a class from BaseRequestHandler and\nredefine its handle() method. You can then run various versions of the service by\ncombining one of the server classes with your request handler class.\nThe Mix-in class must come first, since it overrides a method defined in\nUDPServer! Setting the various member variables also changes the behavior of\nthe underlying server mechanism.\nIt is designed to match the working of the Python tokenizer exactly, except that it\nproduces COMMENT tokens for comments and gives type OP for all operators.\nAdditionally, all token lists start with an ENCODING token which tells you which\nencoding was used to decode the bytes stream.\ngetopt() - Parse command line options gnu_getopt() - Like getopt(), but allow\noption and non-option arguments to be intermixed. GetoptError -- exception (class)\nraised with 'opt' attribute, which is the option involved with the exception.\nNote: there is a certain baseline overhead associated with executing a pass\nstatement. It differs between versions. The code here doesn't try to hide it, but\nyou should be aware of it. The baseline overhead can be measured by invoking\nthe program without arguments.\nClasses can use the same interfaces to control copying that they use to control\npickling: they can define methods called getinitargs (), getstate 0 and\nsetstate (). See the documentation for module \"pickle\" for information on these\nmethods.\nYou may add Your own copyright statement to Your modifications and may provide\nadditional or different license terms and conditions for use, reproduction, or\ndistribution of Your modifications, or for any such Derivative Works as a whole,\nprovided Your use, reproduction, and distribution of the Work otherwise complies\nwith the conditions stated in this License.",
+    "A numeraçao das paginas começa na introduçao, e OS anexos sâo identificados\npor letras maiusculas em ordem alfabética. O orçamento aprovado para O proximo\nexercicio prevê investimentos em transporte, saneamento e reforma das escolas.\nA padaria da esquina aumentou a produçao de paes para atender à procura dos\nmoradores nos fins de semana. Em caso de duvida sobre o preenchimento do\nformulario, procure O atendimento na sala cento e doze, no térreo. A prefeitura\ninformou que a coleta seletiva passara a ocorrer às terças e quintas, em todos OS\nbairros da regiao.\nEm caso de duvida sobre o preenchimento do formulario, procure o atendimento\nna sala cento e doze, no térreo. O museu recebeu mais de doze mil visitantes\ndurante O mês de julho, O maior numero desde a reabertura das salas. Cada item\nda encomenda foi embalado individualmente, pesado e registrado antes de seguir\npara a expediçao.\nCabo de rede: 33 unidades a R$ 372,10 totalizam R$ 12.279,30, pedido 2688/22.\nA prefeitura informou que a coleta seletiva passara a ocorrer às terças e quintas,\nem todos OS bairros da regiao. A reuniao da diretoria foi adiada porque dois\nconselheiros nâo conseguiram chegar a tempo por causa da chuva forte. Os\nrelatorios mensais de consumo de energia mostram uma queda de oito por cento\ndepois da troca das lâmpadas. O curso de formaçao tem duraçao de quarenta\nhoras, divididas em dez encontros semanais de quatro horas cada um. O mapa da\nregiao indica as estradas principais, OS rios, OS pontos de abastecimento e as\nareas de preservaçao.\nConforme combinado, O pagamento sera dividido em três parcelas iguais, com\nvencimento no dia dez de cada mês. A ponte sobre O rio ficara fechada para obras\nentre as vinte e duas horas de sabado e as cinco horas de domingo. O armazém\nrecebeu na segunda-feira três caminhôes com caixas de papelao, e a conferência\nterminou antes do almoço. A estaçao meteorologica registrou ventos de\nintensidade moderada e temperatura minima de doze graus durante a\nmadrugada.\nO laboratorio de quimica guarda OS reagentes em armarios ventilados,\netiquetados com O nome, a data e a validade. A numeraçao das paginas começa\nna introduçao, e OS anexos sâo identificados por letras maiusculas em ordem\nalfabética. O orçamento aprovado para o proximo exercicio prevê investimentos\nem transporte, saneamento e reforma das escolas. Depois da leitura do edital, OS\ncandidatos puderam tirar duvidas com a comissao organizadora em sessao\npublica. A estaçao meteorologica registrou ventos de intensidade moderada e\ntemperatura minima de doze graus durante a madrugada.\nOs relatorios mensais de consumo de energia mostram uma queda de oito por\ncento depois da troca das lâmpadas. A numeraçao das paginas começa na\nintroduçao, e OS anexos sâo identificados por letras maiusculas em ordem"
+   ],
+   "confs": [
+    0.9963070143253432,
+    0.9694579170461286
+   ]
+  }
+ ]
+}

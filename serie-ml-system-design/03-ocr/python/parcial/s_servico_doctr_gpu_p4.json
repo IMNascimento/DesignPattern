@@ -1,0 +1,84 @@
+{
+ "_quando": "2026-12-30 04:30:46",
+ "_load_inicio": [
+  4.119140625,
+  7.3759765625,
+  9.92333984375
+ ],
+ "procs": 4,
+ "fila_max": 16,
+ "motor": "doctr",
+ "disp": "gpu",
+ "arquivos_por_rodada": 40,
+ "mix_arquivos": [
+  "a_pagina.png",
+  "b_pagina.jpg",
+  "c_digital_24p.pdf",
+  "d_escaneado_3p.pdf"
+ ],
+ "por_conexoes": {
+  "1": {
+   "arquivos": 40,
+   "paginas": 290,
+   "erros": 0,
+   "rejeicoes_429": 0,
+   "duracao_s": 28.463345451,
+   "arquivos_por_s": 1.4053161835407049,
+   "paginas_por_s": 10.18854233067011,
+   "paginas_por_min": 611.3125398402066,
+   "p50_ms": 435.1987940000017,
+   "p95_ms": 1237.580635000002,
+   "p99_ms": 6970.524519,
+   "max_ms": 6970.524519,
+   "rejeitados_servidor": 0
+  },
+  "4": {
+   "arquivos": 40,
+   "paginas": 290,
+   "erros": 0,
+   "rejeicoes_429": 0,
+   "duracao_s": 11.549219511,
+   "arquivos_por_s": 3.463437504318122,
+   "paginas_por_s": 25.109921906306383,
+   "paginas_por_min": 1506.595314378383,
+   "p50_ms": 910.1650460000001,
+   "p95_ms": 2385.001817999999,
+   "p99_ms": 2516.168791,
+   "max_ms": 2516.168791,
+   "rejeitados_servidor": 0
+  },
+  "16": {
+   "arquivos": 40,
+   "paginas": 290,
+   "erros": 0,
+   "rejeicoes_429": 0,
+   "duracao_s": 11.172223765,
+   "arquivos_por_s": 3.5803078099197023,
+   "paginas_por_s": 25.957231621917842,
+   "paginas_por_min": 1557.4338973150705,
+   "p50_ms": 3120.648214,
+   "p95_ms": 6281.125409999999,
+   "p99_ms": 6403.873474,
+   "max_ms": 6403.873474,
+   "rejeitados_servidor": 0
+  },
+  "64": {
+   "arquivos": 40,
+   "paginas": 290,
+   "erros": 0,
+   "rejeicoes_429": 78,
+   "duracao_s": 11.173214609,
+   "arquivos_por_s": 3.579990307156553,
+   "paginas_por_s": 25.954929726885013,
+   "paginas_por_min": 1557.2957836131009,
+   "p50_ms": 4107.292178000001,
+   "p95_ms": 10812.736632,
+   "p99_ms": 11110.974758999999,
+   "max_ms": 11110.974758999999,
+   "rejeitados_servidor": 78
+  }
+ },
+ "potencia_media_w": 97.64230337078652,
+ "vram_pico_mb": 3528,
+ "rss_pico_mb": 7856.7890625
+}

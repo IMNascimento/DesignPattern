@@ -1,0 +1,7 @@
+== q_doctr_cpu espera trava 03:27:54
+inicio 03:37:23 load 7.08 7.40 8.85 2/2717 1076918
+  doctr cpu p4 t2 lote=None img:limpo:12: 0.29 pag/s, CER 0.0167, WER 0.0847, VRAM 0 MB, RSS 6151 MB, load 9.2
+  doctr cpu p4 t2 lote=None img:ruido:12: 0.30 pag/s, CER 0.0162, WER 0.0829, VRAM 0 MB, RSS 6330 MB, load 9.6
+  doctr cpu p4 t2 lote=None img:baixa:12: 0.30 pag/s, CER 0.0146, WER 0.0726, VRAM 0 MB, RSS 6452 MB, load 9.1
+salvo m_q_doctr_cpu
+fim 03:39:45

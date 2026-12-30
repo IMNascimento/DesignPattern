@@ -1,0 +1,7 @@
+== q_rapidocr_gpu espera trava 02:52:19
+inicio 02:54:08 load 7.54 7.84 7.89 1/2681 1016919
+  rapidocr gpu p1 t1 lote=None img:limpo:24: 1.76 pag/s, CER 0.1803, WER 0.3160, VRAM 1788 MB, RSS 1892 MB, load 6.3
+  rapidocr gpu p1 t1 lote=None img:ruido:24: 1.74 pag/s, CER 0.1246, WER 0.3830, VRAM 1788 MB, RSS 1901 MB, load 5.6
+  rapidocr gpu p1 t1 lote=None img:baixa:24: 1.72 pag/s, CER 0.2070, WER 0.9047, VRAM 1788 MB, RSS 1904 MB, load 4.9
+salvo m_q_rapidocr_gpu
+fim 02:54:53

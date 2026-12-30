@@ -1,0 +1,11 @@
+== g_doctr_gpu espera trava 03:40:29
+inicio 03:59:38 load 14.33 7.87 6.46 2/2721 1105983
+  doctr gpu p1 t1 lote=None img:ruido:12: 2.64 pag/s, CER 0.0162, WER 0.0829, VRAM 882 MB, RSS 1862 MB, load 11.5
+salvo m_g_doctr_gpu_p1
+  doctr gpu p2 t1 lote=None img:ruido:12: 3.47 pag/s, CER 0.0162, WER 0.0829, VRAM 1764 MB, RSS 3543 MB, load 10.0
+salvo m_g_doctr_gpu_p2
+  doctr gpu p3 t1 lote=None img:ruido:12: 4.26 pag/s, CER 0.0162, WER 0.0829, VRAM 2646 MB, RSS 5260 MB, load 8.4
+salvo m_g_doctr_gpu_p3
+  doctr gpu p4 t1 lote=None img:ruido:12: 4.32 pag/s, CER 0.0162, WER 0.0829, VRAM 3528 MB, RSS 6962 MB, load 7.4
+salvo m_g_doctr_gpu_p4
+fim 04:00:35

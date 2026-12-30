@@ -1,0 +1,7 @@
+== q_doctr_gpu espera trava 03:02:50
+inicio 03:06:30 load 1.36 3.60 6.08 1/2736 1041708
+  doctr gpu p1 t1 lote=None img:limpo:24: 2.62 pag/s, CER 0.0163, WER 0.0836, VRAM 882 MB, RSS 1872 MB, load 1.4
+  doctr gpu p1 t1 lote=None img:ruido:24: 2.59 pag/s, CER 0.0161, WER 0.0822, VRAM 882 MB, RSS 1883 MB, load 1.4
+  doctr gpu p1 t1 lote=None img:baixa:24: 2.57 pag/s, CER 0.0147, WER 0.0724, VRAM 882 MB, RSS 1901 MB, load 1.4
+salvo m_q_doctr_gpu
+fim 03:07:05
