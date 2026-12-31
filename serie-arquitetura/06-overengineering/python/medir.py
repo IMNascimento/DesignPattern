@@ -77,6 +77,9 @@ for n, nome in NIVEIS.items():
     R["niveis"][n] = {"nome": nome, "estrutura": estrutura(f"{n}_v1"), "caminho": caminho_da_chamada(f"{n}_v1"),
                       "ns_por_chamada": tempo_ns(f"{n}_v1"), "import_ms": import_ms(f"{n}_v1"),
                       "mudanca_1_novo_tipo": mudanca(f"{n}_v1", f"{n}_v2"), "mudanca_2_uso_unico": mudanca(f"{n}_v2", f"{n}_v3"), "mudanca_3_persistir_usos": mudanca(f"{n}_v3", f"{n}_v4"),
-                      "linhas_apos_as_duas_mudancas": estrutura(f"{n}_v3")["linhas"], "arquivos_apos": estrutura(f"{n}_v3")["arquivos"]}
+                      "linhas_apos_as_duas_mudancas": estrutura(f"{n}_v3")["linhas"], "arquivos_apos": estrutura(f"{n}_v3")["arquivos"],
+                      "linhas_apos_as_tres_mudancas": estrutura(f"{n}_v4")["linhas"], "arquivos_apos_as_tres_mudancas": estrutura(f"{n}_v4")["arquivos"]}
+_c = "import time; t=time.perf_counter(); import dataclasses; print((time.perf_counter()-t)*1000)"
+R["import_dataclasses_ms"] = min(float(subprocess.run([sys.executable, "-c", _c], capture_output=True, text=True).stdout) for _ in range(7))
 json.dump(R, open("resultados.json", "w"), indent=1, ensure_ascii=False)
 print(json.dumps(R, indent=1, ensure_ascii=False))

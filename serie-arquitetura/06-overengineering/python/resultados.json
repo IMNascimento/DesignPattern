@@ -35,7 +35,9 @@
     "linhas_removidas": 3
    },
    "linhas_apos_as_duas_mudancas": 16,
-   "arquivos_apos": 1
+   "arquivos_apos": 1,
+   "linhas_apos_as_tres_mudancas": 18,
+   "arquivos_apos_as_tres_mudancas": 1
   },
   "n1": {
    "nome": "dados_e_tabela",
@@ -68,7 +70,9 @@
     "linhas_removidas": 3
    },
    "linhas_apos_as_duas_mudancas": 19,
-   "arquivos_apos": 1
+   "arquivos_apos": 1,
+   "linhas_apos_as_tres_mudancas": 21,
+   "arquivos_apos_as_tres_mudancas": 1
   },
   "n2": {
    "nome": "camadas_de_livro",
@@ -101,7 +105,10 @@
     "linhas_removidas": 2
    },
    "linhas_apos_as_duas_mudancas": 101,
-   "arquivos_apos": 6
+   "arquivos_apos": 6,
+   "linhas_apos_as_tres_mudancas": 110,
+   "arquivos_apos_as_tres_mudancas": 6
   }
- }
+ },
+ "import_dataclasses_ms": 12.389282986987382
 }
